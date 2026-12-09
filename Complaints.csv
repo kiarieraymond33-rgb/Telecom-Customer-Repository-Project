@@ -1,0 +1,2001 @@
+Complaint_ID,Customer_ID,Complaint_Date,Complaint_Category,Resolution_Status,Resolution_Time_Hours
+CMP001,CUST1666,2025-09-23,Billing/Overcharge,Resolved,15.7
+CMP002,CUST1542,2026-05-02,SIM/Mpesa Issue,Resolved,19.5
+CMP003,CUST612,2026-11-16,Dropped Calls,Resolved,67.2
+CMP004,CUST1141,2025-06-25,Billing/Overcharge,Resolved,63.5
+CMP005,CUST1306,2026-10-05,SIM/Mpesa Issue,Open,
+CMP006,CUST605,2026-10-07,Dropped Calls,Resolved,63.4
+CMP007,CUST1348,2025-08-18,Network Outage,Resolved,26.9
+CMP008,CUST298,2026-05-28,SIM/Mpesa Issue,Resolved,11.8
+CMP009,CUST818,2025-06-13,Billing/Overcharge,Resolved,60.1
+CMP010,CUST1954,2025-06-18,Slow Internet Speed,Resolved,50.8
+CMP011,CUST1145,2026-04-19,Dropped Calls,Resolved,44.2
+CMP012,CUST1087,2025-08-14,SIM/Mpesa Issue,Resolved,71.1
+CMP013,CUST1883,2025-04-19,Billing/Overcharge,Escalated,
+CMP014,CUST1535,2025-07-27,Network Outage,Open,
+CMP015,CUST1540,2026-04-17,Billing/Overcharge,Open,
+CMP016,CUST289,2026-04-29,Slow Internet Speed,Resolved,47.3
+CMP017,CUST1978,2026-05-18,Dropped Calls,Resolved,1.1
+CMP018,CUST861,2025-11-17,Slow Internet Speed,Resolved,58.9
+CMP019,CUST1078,2025-12-28,SIM/Mpesa Issue,Resolved,21.9
+CMP020,CUST1561,2026-10-10,Billing/Overcharge,Resolved,47.9
+CMP021,CUST488,2026-10-22,SIM/Mpesa Issue,Resolved,67.6
+CMP022,CUST1818,2026-05-19,Slow Internet Speed,Resolved,10.1
+CMP023,CUST1646,2025-04-04,Network Outage,Resolved,8.8
+CMP024,CUST1865,2025-11-02,Slow Internet Speed,Resolved,8.2
+CMP025,CUST1371,2026-07-11,Slow Internet Speed,Resolved,40.1
+CMP026,CUST673,2026-07-11,Slow Internet Speed,Resolved,20.0
+CMP027,CUST199,2026-03-07,Slow Internet Speed,Resolved,43.7
+CMP028,CUST1760,2026-10-30,Billing/Overcharge,Resolved,51.8
+CMP029,CUST977,2025-10-10,Billing/Overcharge,Resolved,15.1
+CMP030,CUST1090,2026-03-14,Billing/Overcharge,Resolved,45.8
+CMP031,CUST1474,2026-07-03,Slow Internet Speed,Resolved,19.4
+CMP032,CUST284,2025-05-27,Network Outage,Escalated,
+CMP033,CUST483,2026-03-13,Dropped Calls,Resolved,35.4
+CMP034,CUST467,2025-12-28,Slow Internet Speed,Escalated,
+CMP035,CUST484,2025-10-24,Billing/Overcharge,Resolved,65.2
+CMP036,CUST486,2025-04-12,Billing/Overcharge,Escalated,
+CMP037,CUST116,2025-05-12,Network Outage,Resolved,61.0
+CMP038,CUST1559,2026-03-27,Dropped Calls,Escalated,
+CMP039,CUST900,2026-01-10,SIM/Mpesa Issue,Resolved,7.1
+CMP040,CUST218,2025-03-16,Billing/Overcharge,Resolved,30.8
+CMP041,CUST847,2025-02-14,Dropped Calls,Escalated,
+CMP042,CUST1451,2026-02-16,Dropped Calls,Resolved,20.3
+CMP043,CUST905,2026-05-03,Slow Internet Speed,Resolved,0.8
+CMP044,CUST098,2025-11-20,Slow Internet Speed,Resolved,55.6
+CMP045,CUST801,2025-06-16,Slow Internet Speed,Open,
+CMP046,CUST1933,2026-01-22,Dropped Calls,Resolved,46.1
+CMP047,CUST199,2026-06-30,Slow Internet Speed,Resolved,19.2
+CMP048,CUST391,2025-08-01,Slow Internet Speed,Resolved,53.5
+CMP049,CUST1202,2026-06-21,Slow Internet Speed,Resolved,39.9
+CMP050,CUST552,2025-03-08,Dropped Calls,Resolved,31.1
+CMP051,CUST949,2025-07-28,Dropped Calls,Open,
+CMP052,CUST1105,2026-05-25,Billing/Overcharge,Resolved,1.2
+CMP053,CUST1011,2026-08-22,Slow Internet Speed,Resolved,5.9
+CMP054,CUST1882,2025-05-25,Network Outage,Resolved,63.6
+CMP055,CUST934,2026-08-20,Billing/Overcharge,Resolved,65.1
+CMP056,CUST1827,2026-04-08,Billing/Overcharge,Open,
+CMP057,CUST1837,2025-04-25,Slow Internet Speed,Resolved,39.5
+CMP058,CUST1412,2025-11-06,Dropped Calls,Escalated,
+CMP059,CUST848,2026-10-25,Slow Internet Speed,Resolved,60.2
+CMP060,CUST571,2025-03-18,Dropped Calls,Resolved,42.1
+CMP061,CUST1202,2026-01-19,Network Outage,Resolved,11.1
+CMP062,CUST448,2026-07-25,Slow Internet Speed,Escalated,
+CMP063,CUST864,2025-01-15,Network Outage,Resolved,9.6
+CMP064,CUST600,2025-06-30,Slow Internet Speed,Resolved,22.5
+CMP065,CUST660,2026-10-27,SIM/Mpesa Issue,Open,
+CMP066,CUST264,2026-01-01,Billing/Overcharge,Resolved,64.8
+CMP067,CUST551,2026-03-15,Dropped Calls,Resolved,57.4
+CMP068,CUST630,2025-11-13,Slow Internet Speed,Resolved,62.0
+CMP069,CUST195,2026-11-26,Billing/Overcharge,Resolved,64.8
+CMP070,CUST072,2025-11-29,Dropped Calls,Escalated,
+CMP071,CUST226,2025-11-18,Slow Internet Speed,Resolved,15.5
+CMP072,CUST1550,2026-11-20,Billing/Overcharge,Resolved,18.3
+CMP073,CUST1492,2025-04-20,Dropped Calls,Resolved,7.8
+CMP074,CUST1429,2026-06-14,SIM/Mpesa Issue,Escalated,
+CMP075,CUST933,2025-12-20,SIM/Mpesa Issue,Resolved,56.3
+CMP076,CUST195,2025-11-04,Network Outage,Resolved,63.7
+CMP077,CUST1737,2025-06-11,SIM/Mpesa Issue,Resolved,29.6
+CMP078,CUST154,2026-10-02,Dropped Calls,Resolved,44.9
+CMP079,CUST1875,2026-02-09,Slow Internet Speed,Open,
+CMP080,CUST115,2026-11-14,Slow Internet Speed,Resolved,11.6
+CMP081,CUST1233,2026-04-02,Network Outage,Resolved,67.0
+CMP082,CUST1952,2025-05-18,Slow Internet Speed,Resolved,62.3
+CMP083,CUST003,2025-02-03,Network Outage,Resolved,70.3
+CMP084,CUST568,2025-07-25,Slow Internet Speed,Resolved,58.5
+CMP085,CUST536,2026-07-18,Network Outage,Resolved,63.5
+CMP086,CUST076,2026-03-24,Network Outage,Resolved,2.3
+CMP087,CUST828,2025-09-21,Slow Internet Speed,Resolved,53.2
+CMP088,CUST1936,2026-02-21,Slow Internet Speed,Resolved,24.3
+CMP089,CUST717,2025-04-08,Slow Internet Speed,Resolved,67.1
+CMP090,CUST1305,2025-05-24,Dropped Calls,Resolved,57.9
+CMP091,CUST734,2025-12-25,Slow Internet Speed,Open,
+CMP092,CUST960,2026-06-23,Billing/Overcharge,Resolved,62.3
+CMP093,CUST935,2026-02-27,Slow Internet Speed,Resolved,58.5
+CMP094,CUST1869,2026-05-31,Billing/Overcharge,Resolved,19.6
+CMP095,CUST480,2025-04-11,Dropped Calls,Resolved,56.8
+CMP096,CUST176,2026-08-10,Billing/Overcharge,Resolved,8.2
+CMP097,CUST580,2026-02-10,SIM/Mpesa Issue,Resolved,62.9
+CMP098,CUST048,2026-08-13,Slow Internet Speed,Resolved,61.9
+CMP099,CUST756,2025-06-16,Billing/Overcharge,Open,
+CMP100,CUST742,2026-01-21,Slow Internet Speed,Resolved,16.4
+CMP101,CUST1797,2025-12-20,Slow Internet Speed,Resolved,58.9
+CMP102,CUST373,2025-01-11,Dropped Calls,Resolved,33.4
+CMP103,CUST1098,2025-08-25,Network Outage,Resolved,22.3
+CMP104,CUST957,2026-03-29,Network Outage,Resolved,57.4
+CMP105,CUST1204,2025-11-03,Billing/Overcharge,Resolved,16.8
+CMP106,CUST084,2025-07-29,Billing/Overcharge,Resolved,2.2
+CMP107,CUST1512,2025-04-24,Billing/Overcharge,Resolved,14.3
+CMP108,CUST360,2026-04-16,Billing/Overcharge,Resolved,24.0
+CMP109,CUST823,2026-04-01,Billing/Overcharge,Open,
+CMP110,CUST1412,2025-05-02,Slow Internet Speed,Resolved,62.3
+CMP111,CUST1610,2026-08-09,Network Outage,Escalated,
+CMP112,CUST449,2026-08-06,Dropped Calls,Resolved,69.6
+CMP113,CUST1859,2026-11-09,Slow Internet Speed,Resolved,20.5
+CMP114,CUST469,2025-01-24,Billing/Overcharge,Open,
+CMP115,CUST680,2025-08-04,Slow Internet Speed,Resolved,46.4
+CMP116,CUST907,2026-08-28,Dropped Calls,Resolved,29.1
+CMP117,CUST354,2026-07-05,Slow Internet Speed,Escalated,
+CMP118,CUST1637,2025-05-11,Network Outage,Open,
+CMP119,CUST1241,2025-04-12,Dropped Calls,Resolved,70.7
+CMP120,CUST1222,2025-08-27,Network Outage,Resolved,38.8
+CMP121,CUST1812,2026-03-28,Dropped Calls,Resolved,67.7
+CMP122,CUST276,2025-11-28,Slow Internet Speed,Resolved,8.7
+CMP123,CUST614,2025-03-10,Billing/Overcharge,Resolved,69.9
+CMP124,CUST936,2025-09-06,Slow Internet Speed,Resolved,13.3
+CMP125,CUST1648,2025-01-18,Billing/Overcharge,Resolved,69.3
+CMP126,CUST930,2026-10-05,Network Outage,Resolved,19.5
+CMP127,CUST007,2026-05-01,Slow Internet Speed,Resolved,8.3
+CMP128,CUST1711,2026-05-26,Billing/Overcharge,Resolved,31.6
+CMP129,CUST304,2026-01-07,Dropped Calls,Resolved,52.6
+CMP130,CUST029,2026-08-08,Slow Internet Speed,Resolved,22.9
+CMP131,CUST047,2026-09-09,Network Outage,Resolved,43.8
+CMP132,CUST002,2025-07-01,SIM/Mpesa Issue,Resolved,37.1
+CMP133,CUST1668,2026-08-21,SIM/Mpesa Issue,Resolved,28.0
+CMP134,CUST1873,2026-11-27,Slow Internet Speed,Resolved,41.7
+CMP135,CUST183,2026-09-07,Billing/Overcharge,Escalated,
+CMP136,CUST917,2026-06-25,Slow Internet Speed,Resolved,18.7
+CMP137,CUST067,2025-05-03,Slow Internet Speed,Open,
+CMP138,CUST1785,2026-07-29,Billing/Overcharge,Resolved,51.2
+CMP139,CUST1833,2026-10-14,Dropped Calls,Resolved,0.6
+CMP140,CUST1202,2025-06-23,Slow Internet Speed,Resolved,66.7
+CMP141,CUST154,2025-07-29,Billing/Overcharge,Open,
+CMP142,CUST1259,2026-10-18,Slow Internet Speed,Resolved,39.0
+CMP143,CUST1301,2026-05-02,Dropped Calls,Resolved,51.9
+CMP144,CUST1300,2025-10-13,Billing/Overcharge,Resolved,53.5
+CMP145,CUST564,2025-06-22,Dropped Calls,Resolved,48.4
+CMP146,CUST1583,2026-08-21,Slow Internet Speed,Escalated,
+CMP147,CUST754,2025-04-22,Dropped Calls,Escalated,
+CMP148,CUST1000,2025-06-02,Slow Internet Speed,Resolved,26.5
+CMP149,CUST1244,2026-08-29,Slow Internet Speed,Resolved,5.5
+CMP150,CUST1735,2026-03-30,Network Outage,Resolved,48.0
+CMP151,CUST1943,2026-01-12,Billing/Overcharge,Open,
+CMP152,CUST1809,2025-10-28,SIM/Mpesa Issue,Resolved,24.1
+CMP153,CUST1439,2026-07-23,Billing/Overcharge,Resolved,22.9
+CMP154,CUST1864,2025-10-12,Slow Internet Speed,Open,
+CMP155,CUST681,2025-05-15,Dropped Calls,Resolved,61.1
+CMP156,CUST741,2025-10-12,SIM/Mpesa Issue,Open,
+CMP157,CUST392,2025-11-11,Dropped Calls,Resolved,52.0
+CMP158,CUST639,2026-09-19,Network Outage,Resolved,22.0
+CMP159,CUST717,2025-01-21,Slow Internet Speed,Resolved,22.6
+CMP160,CUST1687,2026-01-14,Slow Internet Speed,Resolved,29.7
+CMP161,CUST1615,2025-10-29,Slow Internet Speed,Resolved,29.3
+CMP162,CUST1400,2025-05-25,Billing/Overcharge,Open,
+CMP163,CUST1369,2025-12-11,Slow Internet Speed,Resolved,21.6
+CMP164,CUST1621,2025-12-19,Network Outage,Resolved,9.6
+CMP165,CUST1948,2026-06-25,Slow Internet Speed,Escalated,
+CMP166,CUST583,2026-05-20,SIM/Mpesa Issue,Resolved,30.6
+CMP167,CUST1203,2026-04-18,Dropped Calls,Resolved,67.7
+CMP168,CUST1625,2026-11-24,Slow Internet Speed,Open,
+CMP169,CUST1866,2025-01-07,SIM/Mpesa Issue,Resolved,48.9
+CMP170,CUST382,2025-10-17,Dropped Calls,Escalated,
+CMP171,CUST1077,2025-06-18,Slow Internet Speed,Resolved,65.1
+CMP172,CUST1705,2025-09-06,Network Outage,Resolved,44.5
+CMP173,CUST155,2025-05-17,Dropped Calls,Resolved,22.0
+CMP174,CUST1106,2026-07-15,Slow Internet Speed,Resolved,39.7
+CMP175,CUST1455,2025-04-07,Slow Internet Speed,Open,
+CMP176,CUST240,2025-08-17,Network Outage,Resolved,0.5
+CMP177,CUST735,2026-11-21,Billing/Overcharge,Resolved,21.0
+CMP178,CUST1167,2026-06-01,Slow Internet Speed,Resolved,31.2
+CMP179,CUST112,2025-06-14,Billing/Overcharge,Open,
+CMP180,CUST1999,2025-12-01,Network Outage,Open,
+CMP181,CUST1284,2026-09-03,Dropped Calls,Resolved,42.0
+CMP182,CUST164,2026-08-31,Network Outage,Resolved,47.3
+CMP183,CUST1030,2026-11-04,Dropped Calls,Escalated,
+CMP184,CUST1174,2025-09-28,SIM/Mpesa Issue,Resolved,33.7
+CMP185,CUST1476,2026-07-31,Billing/Overcharge,Resolved,32.1
+CMP186,CUST1596,2025-11-04,Slow Internet Speed,Resolved,15.8
+CMP187,CUST727,2026-07-15,Network Outage,Resolved,34.3
+CMP188,CUST095,2025-02-03,Billing/Overcharge,Resolved,64.9
+CMP189,CUST1562,2025-02-21,Billing/Overcharge,Resolved,57.4
+CMP190,CUST011,2026-05-11,Dropped Calls,Resolved,12.6
+CMP191,CUST981,2025-07-14,Slow Internet Speed,Resolved,6.6
+CMP192,CUST1486,2026-09-27,Slow Internet Speed,Resolved,37.4
+CMP193,CUST1627,2026-09-12,Slow Internet Speed,Resolved,45.8
+CMP194,CUST1586,2026-07-23,Slow Internet Speed,Resolved,24.5
+CMP195,CUST1226,2025-07-31,Billing/Overcharge,Resolved,59.0
+CMP196,CUST1780,2025-07-27,Network Outage,Resolved,54.2
+CMP197,CUST1672,2026-07-19,Dropped Calls,Escalated,
+CMP198,CUST1476,2026-09-19,Slow Internet Speed,Resolved,48.6
+CMP199,CUST1453,2025-07-16,Billing/Overcharge,Resolved,16.6
+CMP200,CUST1403,2025-11-09,Dropped Calls,Resolved,14.7
+CMP201,CUST1607,2025-11-06,Slow Internet Speed,Resolved,2.2
+CMP202,CUST989,2025-12-25,Slow Internet Speed,Resolved,18.0
+CMP203,CUST941,2025-01-11,Slow Internet Speed,Escalated,
+CMP204,CUST1241,2026-05-19,Billing/Overcharge,Resolved,34.5
+CMP205,CUST1777,2025-11-26,Slow Internet Speed,Resolved,61.3
+CMP206,CUST1894,2025-04-11,Billing/Overcharge,Resolved,5.7
+CMP207,CUST1217,2026-01-14,Billing/Overcharge,Resolved,30.1
+CMP208,CUST1424,2025-08-31,Slow Internet Speed,Resolved,45.5
+CMP209,CUST430,2026-06-05,SIM/Mpesa Issue,Resolved,14.4
+CMP210,CUST131,2025-08-11,Network Outage,Resolved,50.3
+CMP211,CUST1852,2025-04-11,Slow Internet Speed,Resolved,35.8
+CMP212,CUST811,2025-01-10,Slow Internet Speed,Resolved,17.9
+CMP213,CUST1185,2026-06-19,Billing/Overcharge,Resolved,47.4
+CMP214,CUST071,2025-11-14,Billing/Overcharge,Resolved,0.9
+CMP215,CUST1266,2026-08-02,Slow Internet Speed,Resolved,54.2
+CMP216,CUST620,2026-06-22,Dropped Calls,Open,
+CMP217,CUST1896,2025-04-24,Billing/Overcharge,Escalated,
+CMP218,CUST1920,2025-08-19,Billing/Overcharge,Resolved,55.6
+CMP219,CUST1147,2025-09-12,Slow Internet Speed,Resolved,8.1
+CMP220,CUST1551,2026-03-29,Billing/Overcharge,Resolved,30.9
+CMP221,CUST1480,2025-07-02,SIM/Mpesa Issue,Resolved,13.1
+CMP222,CUST281,2025-10-23,Billing/Overcharge,Resolved,69.0
+CMP223,CUST001,2025-03-26,Dropped Calls,Escalated,
+CMP224,CUST192,2026-11-25,Slow Internet Speed,Resolved,37.5
+CMP225,CUST714,2026-09-07,Slow Internet Speed,Resolved,4.1
+CMP226,CUST238,2026-07-10,Slow Internet Speed,Resolved,18.3
+CMP227,CUST528,2026-08-06,Dropped Calls,Resolved,61.2
+CMP228,CUST184,2026-10-17,Billing/Overcharge,Resolved,33.1
+CMP229,CUST1164,2025-11-28,Billing/Overcharge,Escalated,
+CMP230,CUST345,2026-08-24,Billing/Overcharge,Resolved,57.8
+CMP231,CUST471,2026-12-08,Dropped Calls,Open,
+CMP232,CUST846,2026-06-14,Slow Internet Speed,Resolved,48.2
+CMP233,CUST136,2025-10-12,Billing/Overcharge,Resolved,71.1
+CMP234,CUST1096,2026-11-10,Dropped Calls,Open,
+CMP235,CUST090,2025-02-23,Billing/Overcharge,Resolved,43.1
+CMP236,CUST450,2025-02-26,Billing/Overcharge,Resolved,68.4
+CMP237,CUST1609,2025-01-13,Billing/Overcharge,Open,
+CMP238,CUST1280,2025-07-24,Slow Internet Speed,Resolved,64.2
+CMP239,CUST297,2025-08-31,Dropped Calls,Resolved,44.3
+CMP240,CUST700,2026-10-08,Dropped Calls,Resolved,51.9
+CMP241,CUST1556,2025-10-08,Network Outage,Open,
+CMP242,CUST998,2026-08-13,Slow Internet Speed,Resolved,36.6
+CMP243,CUST1495,2025-08-08,Network Outage,Resolved,59.9
+CMP244,CUST1909,2026-04-12,Dropped Calls,Resolved,39.7
+CMP245,CUST590,2026-02-02,Network Outage,Resolved,64.7
+CMP246,CUST826,2025-08-26,Slow Internet Speed,Escalated,
+CMP247,CUST230,2026-07-30,Network Outage,Resolved,53.7
+CMP248,CUST111,2025-04-26,Billing/Overcharge,Resolved,34.4
+CMP249,CUST988,2025-01-15,Slow Internet Speed,Resolved,19.0
+CMP250,CUST380,2025-12-12,Network Outage,Resolved,18.2
+CMP251,CUST1460,2026-08-16,Dropped Calls,Resolved,46.1
+CMP252,CUST1887,2026-03-13,Dropped Calls,Resolved,55.3
+CMP253,CUST1970,2026-11-30,Billing/Overcharge,Escalated,
+CMP254,CUST668,2026-04-22,Slow Internet Speed,Open,
+CMP255,CUST610,2026-06-25,SIM/Mpesa Issue,Resolved,37.8
+CMP256,CUST494,2025-04-24,Dropped Calls,Open,
+CMP257,CUST194,2026-03-14,Billing/Overcharge,Resolved,45.3
+CMP258,CUST835,2026-04-24,Billing/Overcharge,Resolved,20.1
+CMP259,CUST1061,2025-03-15,Dropped Calls,Open,
+CMP260,CUST1119,2025-02-22,Billing/Overcharge,Resolved,6.0
+CMP261,CUST064,2025-07-04,Slow Internet Speed,Resolved,20.9
+CMP262,CUST464,2026-06-02,Billing/Overcharge,Resolved,19.9
+CMP263,CUST157,2025-07-04,Dropped Calls,Open,
+CMP264,CUST1517,2026-04-27,SIM/Mpesa Issue,Resolved,23.4
+CMP265,CUST1976,2026-10-03,Slow Internet Speed,Resolved,39.1
+CMP266,CUST1159,2025-01-16,Billing/Overcharge,Resolved,10.4
+CMP267,CUST684,2025-05-24,Slow Internet Speed,Resolved,17.0
+CMP268,CUST365,2026-05-20,Network Outage,Resolved,50.1
+CMP269,CUST699,2025-08-17,Dropped Calls,Escalated,
+CMP270,CUST554,2025-09-19,Network Outage,Resolved,51.0
+CMP271,CUST870,2025-01-29,Slow Internet Speed,Open,
+CMP272,CUST636,2025-11-19,Billing/Overcharge,Resolved,5.1
+CMP273,CUST1652,2026-03-02,Network Outage,Resolved,29.6
+CMP274,CUST1995,2026-10-22,Slow Internet Speed,Resolved,39.3
+CMP275,CUST1170,2026-05-16,Billing/Overcharge,Escalated,
+CMP276,CUST045,2025-05-13,Billing/Overcharge,Escalated,
+CMP277,CUST954,2025-06-18,Slow Internet Speed,Open,
+CMP278,CUST794,2026-08-13,Slow Internet Speed,Open,
+CMP279,CUST1657,2026-11-25,Billing/Overcharge,Resolved,30.2
+CMP280,CUST525,2026-09-20,Network Outage,Resolved,15.3
+CMP281,CUST292,2026-05-01,Billing/Overcharge,Resolved,30.5
+CMP282,CUST491,2025-09-07,Slow Internet Speed,Resolved,65.2
+CMP283,CUST066,2025-05-11,Slow Internet Speed,Resolved,42.3
+CMP284,CUST1569,2026-05-01,Network Outage,Resolved,50.2
+CMP285,CUST924,2025-06-02,Billing/Overcharge,Resolved,61.8
+CMP286,CUST763,2025-09-30,Network Outage,Resolved,55.2
+CMP287,CUST342,2026-11-06,Dropped Calls,Resolved,27.7
+CMP288,CUST1070,2026-04-05,Billing/Overcharge,Open,
+CMP289,CUST1943,2026-06-21,SIM/Mpesa Issue,Resolved,0.9
+CMP290,CUST535,2025-03-07,Slow Internet Speed,Escalated,
+CMP291,CUST1381,2026-06-24,Dropped Calls,Resolved,25.7
+CMP292,CUST1964,2026-03-28,SIM/Mpesa Issue,Resolved,54.4
+CMP293,CUST935,2026-10-29,SIM/Mpesa Issue,Resolved,61.5
+CMP294,CUST1845,2025-03-18,Billing/Overcharge,Resolved,68.7
+CMP295,CUST240,2025-08-24,Slow Internet Speed,Resolved,30.5
+CMP296,CUST1887,2025-11-29,Slow Internet Speed,Resolved,53.9
+CMP297,CUST1175,2025-07-24,Slow Internet Speed,Escalated,
+CMP298,CUST437,2026-09-24,SIM/Mpesa Issue,Resolved,39.5
+CMP299,CUST1224,2026-08-28,Dropped Calls,Open,
+CMP300,CUST1631,2026-02-07,Billing/Overcharge,Resolved,43.6
+CMP301,CUST465,2026-06-06,Billing/Overcharge,Resolved,16.3
+CMP302,CUST1506,2025-05-26,Billing/Overcharge,Resolved,16.2
+CMP303,CUST1005,2026-05-27,Slow Internet Speed,Open,
+CMP304,CUST1175,2026-06-04,Billing/Overcharge,Resolved,31.7
+CMP305,CUST1073,2025-10-31,Dropped Calls,Open,
+CMP306,CUST1767,2025-04-08,Slow Internet Speed,Resolved,2.6
+CMP307,CUST1833,2025-09-07,Slow Internet Speed,Open,
+CMP308,CUST1843,2026-04-01,SIM/Mpesa Issue,Resolved,24.5
+CMP309,CUST412,2025-10-19,Slow Internet Speed,Open,
+CMP310,CUST1551,2026-08-26,Billing/Overcharge,Resolved,49.1
+CMP311,CUST1429,2026-01-15,Dropped Calls,Resolved,29.4
+CMP312,CUST1414,2026-09-11,Slow Internet Speed,Resolved,12.3
+CMP313,CUST392,2025-04-27,Slow Internet Speed,Open,
+CMP314,CUST033,2026-07-23,Billing/Overcharge,Open,
+CMP315,CUST149,2025-12-08,Slow Internet Speed,Resolved,33.9
+CMP316,CUST341,2025-02-16,Billing/Overcharge,Resolved,9.6
+CMP317,CUST330,2025-03-09,SIM/Mpesa Issue,Resolved,45.0
+CMP318,CUST872,2026-02-14,SIM/Mpesa Issue,Resolved,2.4
+CMP319,CUST324,2026-06-10,Billing/Overcharge,Resolved,28.7
+CMP320,CUST1673,2025-05-16,Network Outage,Resolved,40.9
+CMP321,CUST1246,2026-04-21,Billing/Overcharge,Open,
+CMP322,CUST1653,2025-02-02,SIM/Mpesa Issue,Open,
+CMP323,CUST028,2026-08-21,Billing/Overcharge,Resolved,2.4
+CMP324,CUST1246,2026-04-07,Slow Internet Speed,Resolved,46.5
+CMP325,CUST1367,2025-09-22,Dropped Calls,Resolved,10.2
+CMP326,CUST1880,2026-06-28,Billing/Overcharge,Resolved,33.5
+CMP327,CUST842,2026-11-09,Dropped Calls,Resolved,4.1
+CMP328,CUST934,2026-05-03,Billing/Overcharge,Open,
+CMP329,CUST1491,2025-10-31,Slow Internet Speed,Resolved,27.6
+CMP330,CUST106,2025-08-30,Dropped Calls,Resolved,15.6
+CMP331,CUST353,2026-06-14,Slow Internet Speed,Resolved,23.9
+CMP332,CUST1177,2025-07-10,Slow Internet Speed,Resolved,54.9
+CMP333,CUST1557,2025-07-09,Billing/Overcharge,Open,
+CMP334,CUST1940,2026-05-19,Slow Internet Speed,Resolved,27.6
+CMP335,CUST528,2026-04-27,Slow Internet Speed,Resolved,54.3
+CMP336,CUST1282,2026-07-04,Billing/Overcharge,Escalated,
+CMP337,CUST1327,2025-09-13,Dropped Calls,Open,
+CMP338,CUST804,2025-10-08,Billing/Overcharge,Resolved,60.0
+CMP339,CUST165,2026-10-13,Billing/Overcharge,Escalated,
+CMP340,CUST395,2026-02-17,Slow Internet Speed,Resolved,18.5
+CMP341,CUST113,2026-01-24,Slow Internet Speed,Resolved,6.4
+CMP342,CUST647,2026-12-04,SIM/Mpesa Issue,Resolved,1.9
+CMP343,CUST768,2026-04-29,Billing/Overcharge,Open,
+CMP344,CUST553,2025-05-31,Slow Internet Speed,Resolved,39.1
+CMP345,CUST1799,2026-06-09,Network Outage,Resolved,72.0
+CMP346,CUST1589,2025-08-16,Billing/Overcharge,Resolved,25.5
+CMP347,CUST1867,2025-05-04,Billing/Overcharge,Open,
+CMP348,CUST626,2025-02-09,Dropped Calls,Resolved,47.0
+CMP349,CUST319,2025-08-01,Billing/Overcharge,Resolved,56.4
+CMP350,CUST1724,2026-10-11,Billing/Overcharge,Resolved,47.1
+CMP351,CUST1705,2025-07-09,Slow Internet Speed,Resolved,54.4
+CMP352,CUST347,2025-05-10,Billing/Overcharge,Resolved,68.4
+CMP353,CUST545,2025-03-30,Slow Internet Speed,Resolved,14.8
+CMP354,CUST1544,2025-03-06,Billing/Overcharge,Open,
+CMP355,CUST1480,2026-11-03,Billing/Overcharge,Resolved,2.0
+CMP356,CUST1025,2025-10-04,Slow Internet Speed,Open,
+CMP357,CUST317,2025-01-22,Slow Internet Speed,Resolved,11.4
+CMP358,CUST800,2026-09-26,Billing/Overcharge,Escalated,
+CMP359,CUST479,2025-11-18,Dropped Calls,Resolved,9.5
+CMP360,CUST387,2026-07-24,Dropped Calls,Resolved,48.4
+CMP361,CUST1493,2025-05-18,SIM/Mpesa Issue,Resolved,40.8
+CMP362,CUST453,2025-11-17,Slow Internet Speed,Resolved,16.1
+CMP363,CUST1196,2025-10-28,Slow Internet Speed,Escalated,
+CMP364,CUST870,2026-11-14,Network Outage,Resolved,50.5
+CMP365,CUST910,2025-02-13,Slow Internet Speed,Resolved,55.3
+CMP366,CUST1970,2026-11-26,Billing/Overcharge,Open,
+CMP367,CUST024,2025-01-10,Dropped Calls,Escalated,
+CMP368,CUST1248,2025-12-29,SIM/Mpesa Issue,Escalated,
+CMP369,CUST976,2025-04-11,SIM/Mpesa Issue,Resolved,12.5
+CMP370,CUST1778,2025-09-21,Dropped Calls,Resolved,43.9
+CMP371,CUST1997,2025-04-29,Dropped Calls,Resolved,54.0
+CMP372,CUST1973,2026-05-20,Network Outage,Resolved,8.7
+CMP373,CUST1176,2026-11-05,Dropped Calls,Resolved,59.1
+CMP374,CUST265,2026-11-27,Slow Internet Speed,Resolved,69.5
+CMP375,CUST241,2026-06-22,Slow Internet Speed,Resolved,8.2
+CMP376,CUST848,2025-02-28,Billing/Overcharge,Resolved,2.3
+CMP377,CUST1259,2026-10-01,Dropped Calls,Open,
+CMP378,CUST1280,2025-07-01,Dropped Calls,Open,
+CMP379,CUST1836,2025-05-07,Billing/Overcharge,Open,
+CMP380,CUST493,2025-10-02,Billing/Overcharge,Resolved,22.8
+CMP381,CUST1576,2025-01-08,Dropped Calls,Resolved,48.9
+CMP382,CUST1753,2025-09-12,Slow Internet Speed,Resolved,69.0
+CMP383,CUST911,2026-06-08,Billing/Overcharge,Resolved,28.9
+CMP384,CUST1438,2025-03-23,Slow Internet Speed,Resolved,51.6
+CMP385,CUST170,2026-02-01,Dropped Calls,Escalated,
+CMP386,CUST269,2025-08-31,Slow Internet Speed,Open,
+CMP387,CUST1980,2025-07-13,Network Outage,Resolved,5.9
+CMP388,CUST1900,2026-10-21,Billing/Overcharge,Open,
+CMP389,CUST533,2025-08-12,Billing/Overcharge,Resolved,49.9
+CMP390,CUST870,2026-02-12,SIM/Mpesa Issue,Resolved,45.3
+CMP391,CUST335,2025-04-20,Slow Internet Speed,Open,
+CMP392,CUST641,2026-09-26,Slow Internet Speed,Resolved,7.8
+CMP393,CUST570,2025-03-15,Slow Internet Speed,Open,
+CMP394,CUST1528,2025-06-11,Slow Internet Speed,Open,
+CMP395,CUST1680,2025-04-20,Slow Internet Speed,Resolved,55.7
+CMP396,CUST1913,2025-03-17,Billing/Overcharge,Resolved,61.3
+CMP397,CUST1437,2025-05-22,Network Outage,Resolved,43.4
+CMP398,CUST087,2025-03-28,Slow Internet Speed,Resolved,9.2
+CMP399,CUST1265,2025-04-13,Slow Internet Speed,Resolved,70.8
+CMP400,CUST979,2026-01-02,Billing/Overcharge,Resolved,56.5
+CMP401,CUST1443,2026-04-08,SIM/Mpesa Issue,Resolved,25.3
+CMP402,CUST1649,2025-11-19,SIM/Mpesa Issue,Resolved,31.1
+CMP403,CUST1659,2025-06-01,Network Outage,Resolved,27.0
+CMP404,CUST1721,2025-01-17,Slow Internet Speed,Resolved,36.7
+CMP405,CUST368,2025-06-15,Billing/Overcharge,Resolved,24.9
+CMP406,CUST027,2025-01-19,Slow Internet Speed,Resolved,61.2
+CMP407,CUST060,2025-06-14,Network Outage,Resolved,59.3
+CMP408,CUST1378,2025-11-23,Billing/Overcharge,Escalated,
+CMP409,CUST1643,2026-02-01,Billing/Overcharge,Resolved,8.0
+CMP410,CUST1392,2025-09-18,Billing/Overcharge,Resolved,69.2
+CMP411,CUST1082,2026-05-15,Slow Internet Speed,Open,
+CMP412,CUST1287,2025-03-22,Dropped Calls,Resolved,45.9
+CMP413,CUST1612,2025-04-06,Billing/Overcharge,Resolved,59.8
+CMP414,CUST432,2026-08-10,Network Outage,Open,
+CMP415,CUST1320,2025-07-11,Slow Internet Speed,Resolved,51.1
+CMP416,CUST752,2026-02-10,Slow Internet Speed,Open,
+CMP417,CUST1802,2026-01-27,Billing/Overcharge,Escalated,
+CMP418,CUST918,2026-08-13,Dropped Calls,Resolved,31.6
+CMP419,CUST1953,2025-06-06,Slow Internet Speed,Resolved,53.0
+CMP420,CUST588,2025-06-18,Slow Internet Speed,Resolved,69.5
+CMP421,CUST1343,2025-10-25,Billing/Overcharge,Resolved,19.8
+CMP422,CUST860,2025-04-02,Slow Internet Speed,Open,
+CMP423,CUST277,2025-12-08,Billing/Overcharge,Resolved,58.3
+CMP424,CUST872,2026-02-12,Dropped Calls,Resolved,39.0
+CMP425,CUST806,2025-04-10,Network Outage,Resolved,35.1
+CMP426,CUST1073,2025-10-07,Slow Internet Speed,Resolved,31.6
+CMP427,CUST1103,2025-01-02,Slow Internet Speed,Resolved,52.8
+CMP428,CUST1312,2025-10-23,SIM/Mpesa Issue,Escalated,
+CMP429,CUST070,2025-07-20,SIM/Mpesa Issue,Resolved,19.7
+CMP430,CUST289,2025-05-28,Dropped Calls,Escalated,
+CMP431,CUST083,2025-11-21,Billing/Overcharge,Escalated,
+CMP432,CUST498,2025-06-28,Network Outage,Resolved,61.4
+CMP433,CUST738,2025-01-20,Dropped Calls,Resolved,59.9
+CMP434,CUST158,2026-09-12,Dropped Calls,Resolved,6.7
+CMP435,CUST027,2026-08-15,Network Outage,Open,
+CMP436,CUST282,2026-09-06,Slow Internet Speed,Open,
+CMP437,CUST824,2025-03-08,Slow Internet Speed,Escalated,
+CMP438,CUST599,2025-10-02,Slow Internet Speed,Open,
+CMP439,CUST1983,2025-12-13,Network Outage,Open,
+CMP440,CUST699,2026-11-27,Network Outage,Open,
+CMP441,CUST1692,2026-02-24,Slow Internet Speed,Resolved,63.5
+CMP442,CUST1028,2025-11-04,Dropped Calls,Resolved,17.9
+CMP443,CUST1739,2026-05-04,SIM/Mpesa Issue,Resolved,33.7
+CMP444,CUST405,2026-08-20,Network Outage,Resolved,44.1
+CMP445,CUST841,2026-07-27,Dropped Calls,Resolved,27.6
+CMP446,CUST367,2025-07-06,Billing/Overcharge,Resolved,2.6
+CMP447,CUST1036,2025-03-26,Dropped Calls,Resolved,61.3
+CMP448,CUST742,2026-09-16,SIM/Mpesa Issue,Resolved,13.5
+CMP449,CUST1793,2025-10-14,Slow Internet Speed,Resolved,15.7
+CMP450,CUST1973,2026-12-03,Slow Internet Speed,Resolved,57.5
+CMP451,CUST1720,2026-09-28,SIM/Mpesa Issue,Resolved,24.8
+CMP452,CUST1932,2025-05-09,Billing/Overcharge,Resolved,63.4
+CMP453,CUST1751,2025-08-18,Billing/Overcharge,Resolved,50.6
+CMP454,CUST1001,2026-02-22,Slow Internet Speed,Resolved,20.3
+CMP455,CUST1350,2025-01-26,Slow Internet Speed,Escalated,
+CMP456,CUST1120,2025-04-27,Slow Internet Speed,Resolved,1.2
+CMP457,CUST627,2026-08-04,Billing/Overcharge,Open,
+CMP458,CUST1011,2025-10-28,Dropped Calls,Resolved,68.3
+CMP459,CUST1255,2025-08-31,Billing/Overcharge,Resolved,6.6
+CMP460,CUST182,2025-10-20,Dropped Calls,Resolved,52.0
+CMP461,CUST1564,2026-04-03,Dropped Calls,Resolved,35.4
+CMP462,CUST1226,2025-02-17,Dropped Calls,Resolved,54.7
+CMP463,CUST720,2025-09-23,Dropped Calls,Resolved,49.9
+CMP464,CUST1141,2025-12-16,Dropped Calls,Open,
+CMP465,CUST637,2026-03-27,Billing/Overcharge,Resolved,46.7
+CMP466,CUST340,2026-01-29,Slow Internet Speed,Resolved,35.6
+CMP467,CUST1336,2025-04-27,Billing/Overcharge,Resolved,57.2
+CMP468,CUST598,2025-05-09,Slow Internet Speed,Resolved,7.2
+CMP469,CUST1528,2026-01-07,Slow Internet Speed,Resolved,16.3
+CMP470,CUST554,2026-08-22,Billing/Overcharge,Open,
+CMP471,CUST829,2026-08-19,Billing/Overcharge,Resolved,50.0
+CMP472,CUST792,2025-03-19,Slow Internet Speed,Resolved,22.4
+CMP473,CUST606,2025-09-29,Network Outage,Resolved,42.1
+CMP474,CUST1998,2026-02-05,Slow Internet Speed,Resolved,34.3
+CMP475,CUST1370,2026-06-09,Network Outage,Resolved,38.5
+CMP476,CUST1608,2025-01-25,Slow Internet Speed,Resolved,30.9
+CMP477,CUST282,2025-11-09,Billing/Overcharge,Resolved,53.8
+CMP478,CUST175,2025-10-13,Slow Internet Speed,Escalated,
+CMP479,CUST918,2025-05-14,Dropped Calls,Escalated,
+CMP480,CUST688,2025-01-17,Dropped Calls,Resolved,24.2
+CMP481,CUST424,2025-12-08,Billing/Overcharge,Resolved,50.8
+CMP482,CUST396,2026-04-17,Network Outage,Resolved,19.9
+CMP483,CUST576,2025-07-27,Billing/Overcharge,Resolved,18.5
+CMP484,CUST393,2026-09-30,Slow Internet Speed,Open,
+CMP485,CUST222,2025-10-18,Slow Internet Speed,Open,
+CMP486,CUST1445,2026-03-02,Billing/Overcharge,Open,
+CMP487,CUST1170,2025-09-10,Billing/Overcharge,Resolved,9.1
+CMP488,CUST296,2025-03-05,Slow Internet Speed,Resolved,14.3
+CMP489,CUST291,2026-02-06,Network Outage,Resolved,9.0
+CMP490,CUST501,2025-05-31,Network Outage,Resolved,38.8
+CMP491,CUST660,2025-10-28,Dropped Calls,Resolved,55.0
+CMP492,CUST445,2025-11-26,Slow Internet Speed,Resolved,13.7
+CMP493,CUST140,2026-02-04,Billing/Overcharge,Open,
+CMP494,CUST1981,2026-08-29,Slow Internet Speed,Resolved,16.0
+CMP495,CUST1083,2025-05-18,Billing/Overcharge,Resolved,35.1
+CMP496,CUST745,2025-03-13,Slow Internet Speed,Resolved,52.3
+CMP497,CUST1006,2026-05-12,Slow Internet Speed,Resolved,70.3
+CMP498,CUST120,2025-07-26,Dropped Calls,Resolved,38.0
+CMP499,CUST940,2026-05-20,Billing/Overcharge,Resolved,20.7
+CMP500,CUST1189,2026-03-08,Network Outage,Resolved,7.7
+CMP501,CUST1772,2025-10-07,Network Outage,Open,
+CMP502,CUST295,2026-07-06,Slow Internet Speed,Resolved,14.4
+CMP503,CUST695,2025-08-03,Slow Internet Speed,Resolved,16.8
+CMP504,CUST1182,2025-01-10,SIM/Mpesa Issue,Resolved,13.3
+CMP505,CUST1603,2026-08-30,Billing/Overcharge,Resolved,1.5
+CMP506,CUST1138,2025-08-09,Slow Internet Speed,Resolved,38.7
+CMP507,CUST328,2025-06-02,Network Outage,Resolved,20.1
+CMP508,CUST565,2025-11-16,Network Outage,Resolved,70.2
+CMP509,CUST1706,2026-01-18,Billing/Overcharge,Resolved,40.1
+CMP510,CUST284,2026-10-06,SIM/Mpesa Issue,Resolved,50.4
+CMP511,CUST487,2026-05-18,Billing/Overcharge,Resolved,9.5
+CMP512,CUST1591,2026-05-22,Billing/Overcharge,Resolved,62.6
+CMP513,CUST193,2025-10-01,Billing/Overcharge,Escalated,
+CMP514,CUST1617,2025-04-03,Billing/Overcharge,Open,
+CMP515,CUST1295,2025-11-25,Slow Internet Speed,Resolved,35.6
+CMP516,CUST1745,2025-07-25,Slow Internet Speed,Resolved,62.9
+CMP517,CUST524,2026-02-07,Billing/Overcharge,Open,
+CMP518,CUST1000,2026-06-05,Slow Internet Speed,Resolved,41.5
+CMP519,CUST317,2025-12-04,Slow Internet Speed,Resolved,34.1
+CMP520,CUST1171,2026-11-05,Slow Internet Speed,Resolved,32.0
+CMP521,CUST601,2026-01-29,SIM/Mpesa Issue,Escalated,
+CMP522,CUST941,2026-07-03,SIM/Mpesa Issue,Resolved,13.7
+CMP523,CUST1275,2025-05-20,SIM/Mpesa Issue,Resolved,4.2
+CMP524,CUST1958,2025-02-01,SIM/Mpesa Issue,Resolved,67.8
+CMP525,CUST1731,2025-04-20,Slow Internet Speed,Resolved,34.7
+CMP526,CUST758,2025-08-20,Dropped Calls,Resolved,59.3
+CMP527,CUST1402,2026-06-25,Billing/Overcharge,Resolved,29.2
+CMP528,CUST1987,2026-08-05,Slow Internet Speed,Resolved,5.8
+CMP529,CUST301,2025-09-14,Network Outage,Resolved,45.5
+CMP530,CUST107,2026-10-21,Dropped Calls,Open,
+CMP531,CUST1548,2025-04-04,Dropped Calls,Resolved,4.3
+CMP532,CUST1096,2025-12-30,Dropped Calls,Resolved,11.2
+CMP533,CUST690,2026-03-29,Slow Internet Speed,Resolved,40.7
+CMP534,CUST1779,2025-12-30,Billing/Overcharge,Resolved,22.2
+CMP535,CUST224,2025-10-19,Billing/Overcharge,Resolved,71.6
+CMP536,CUST1366,2025-07-28,Dropped Calls,Resolved,9.0
+CMP537,CUST1038,2026-03-25,Billing/Overcharge,Resolved,55.2
+CMP538,CUST976,2026-07-23,Slow Internet Speed,Open,
+CMP539,CUST1019,2025-01-12,Slow Internet Speed,Resolved,43.9
+CMP540,CUST1303,2025-04-29,Billing/Overcharge,Resolved,57.0
+CMP541,CUST1486,2026-06-30,Billing/Overcharge,Resolved,16.6
+CMP542,CUST1265,2025-03-22,Billing/Overcharge,Resolved,37.9
+CMP543,CUST1232,2025-03-14,Slow Internet Speed,Resolved,32.7
+CMP544,CUST674,2025-01-09,Billing/Overcharge,Resolved,32.2
+CMP545,CUST939,2026-09-14,Slow Internet Speed,Resolved,62.0
+CMP546,CUST121,2026-02-18,Slow Internet Speed,Resolved,71.3
+CMP547,CUST850,2026-03-01,Slow Internet Speed,Open,
+CMP548,CUST1404,2026-04-28,SIM/Mpesa Issue,Resolved,22.3
+CMP549,CUST675,2025-10-01,Slow Internet Speed,Resolved,44.9
+CMP550,CUST473,2026-03-04,SIM/Mpesa Issue,Resolved,44.1
+CMP551,CUST181,2025-08-01,Billing/Overcharge,Open,
+CMP552,CUST142,2026-01-13,Network Outage,Resolved,53.4
+CMP553,CUST1508,2026-05-30,Dropped Calls,Resolved,68.3
+CMP554,CUST1640,2026-01-30,Slow Internet Speed,Open,
+CMP555,CUST067,2026-07-03,Billing/Overcharge,Resolved,15.4
+CMP556,CUST1730,2025-09-23,SIM/Mpesa Issue,Resolved,15.6
+CMP557,CUST1510,2026-07-04,Network Outage,Resolved,47.7
+CMP558,CUST1591,2025-05-12,Network Outage,Resolved,11.7
+CMP559,CUST1322,2025-05-09,Dropped Calls,Open,
+CMP560,CUST086,2025-09-11,Slow Internet Speed,Escalated,
+CMP561,CUST1369,2025-04-25,Network Outage,Resolved,12.9
+CMP562,CUST1690,2025-06-29,SIM/Mpesa Issue,Resolved,5.9
+CMP563,CUST712,2025-10-15,Slow Internet Speed,Resolved,0.7
+CMP564,CUST1179,2026-11-19,Billing/Overcharge,Resolved,32.7
+CMP565,CUST888,2026-11-08,Slow Internet Speed,Resolved,43.0
+CMP566,CUST1113,2025-03-13,SIM/Mpesa Issue,Resolved,21.3
+CMP567,CUST1663,2025-04-23,Slow Internet Speed,Resolved,17.1
+CMP568,CUST806,2025-02-15,Billing/Overcharge,Resolved,51.0
+CMP569,CUST349,2025-05-04,Network Outage,Open,
+CMP570,CUST105,2025-02-11,Slow Internet Speed,Resolved,50.8
+CMP571,CUST1043,2026-03-24,Billing/Overcharge,Resolved,33.0
+CMP572,CUST379,2026-04-22,Slow Internet Speed,Resolved,49.6
+CMP573,CUST1594,2026-03-20,Network Outage,Resolved,66.6
+CMP574,CUST262,2025-10-31,Slow Internet Speed,Resolved,56.8
+CMP575,CUST044,2026-09-30,Billing/Overcharge,Resolved,45.2
+CMP576,CUST513,2026-11-04,Dropped Calls,Resolved,47.8
+CMP577,CUST225,2025-06-25,SIM/Mpesa Issue,Open,
+CMP578,CUST876,2026-01-24,Slow Internet Speed,Escalated,
+CMP579,CUST1694,2026-02-02,Slow Internet Speed,Resolved,67.3
+CMP580,CUST720,2025-06-12,Dropped Calls,Resolved,30.9
+CMP581,CUST1490,2025-12-02,Network Outage,Resolved,39.4
+CMP582,CUST1743,2026-01-08,Dropped Calls,Resolved,46.8
+CMP583,CUST179,2025-03-23,Billing/Overcharge,Resolved,65.5
+CMP584,CUST1599,2025-01-02,Slow Internet Speed,Resolved,59.6
+CMP585,CUST1381,2026-01-18,Billing/Overcharge,Open,
+CMP586,CUST029,2026-01-14,Slow Internet Speed,Resolved,5.6
+CMP587,CUST080,2025-01-12,Dropped Calls,Resolved,12.4
+CMP588,CUST528,2025-07-27,Slow Internet Speed,Resolved,22.5
+CMP589,CUST1877,2025-05-06,Slow Internet Speed,Resolved,54.1
+CMP590,CUST894,2026-02-23,Dropped Calls,Resolved,41.2
+CMP591,CUST430,2025-02-25,Dropped Calls,Resolved,21.1
+CMP592,CUST1688,2025-03-15,Billing/Overcharge,Resolved,9.4
+CMP593,CUST1134,2026-11-04,Slow Internet Speed,Resolved,49.7
+CMP594,CUST1763,2025-05-24,Slow Internet Speed,Resolved,50.5
+CMP595,CUST748,2025-12-09,Slow Internet Speed,Resolved,67.9
+CMP596,CUST1067,2026-11-01,Slow Internet Speed,Resolved,36.3
+CMP597,CUST1359,2026-11-17,Slow Internet Speed,Resolved,35.8
+CMP598,CUST548,2025-11-24,Slow Internet Speed,Resolved,6.3
+CMP599,CUST527,2025-03-06,Slow Internet Speed,Resolved,3.4
+CMP600,CUST1487,2026-04-02,Slow Internet Speed,Resolved,31.4
+CMP601,CUST814,2025-09-17,Slow Internet Speed,Resolved,23.5
+CMP602,CUST038,2025-04-25,Billing/Overcharge,Resolved,18.4
+CMP603,CUST661,2025-09-20,Billing/Overcharge,Escalated,
+CMP604,CUST1921,2025-04-04,SIM/Mpesa Issue,Open,
+CMP605,CUST630,2025-07-01,Slow Internet Speed,Resolved,7.0
+CMP606,CUST473,2025-12-12,Dropped Calls,Resolved,69.3
+CMP607,CUST1529,2026-02-12,Slow Internet Speed,Escalated,
+CMP608,CUST873,2026-09-26,Dropped Calls,Resolved,60.3
+CMP609,CUST1177,2025-07-27,Billing/Overcharge,Resolved,41.6
+CMP610,CUST1715,2026-05-13,Dropped Calls,Resolved,68.5
+CMP611,CUST1042,2025-11-14,SIM/Mpesa Issue,Resolved,72.0
+CMP612,CUST516,2025-11-09,Dropped Calls,Resolved,48.6
+CMP613,CUST1965,2025-06-08,Dropped Calls,Resolved,19.8
+CMP614,CUST151,2026-08-20,Network Outage,Resolved,3.4
+CMP615,CUST1177,2026-06-26,Billing/Overcharge,Resolved,54.6
+CMP616,CUST158,2026-04-23,Billing/Overcharge,Resolved,34.1
+CMP617,CUST1909,2026-05-14,Billing/Overcharge,Resolved,47.1
+CMP618,CUST223,2026-01-30,Network Outage,Resolved,66.0
+CMP619,CUST1238,2025-04-25,Network Outage,Escalated,
+CMP620,CUST1230,2026-11-23,Billing/Overcharge,Resolved,13.5
+CMP621,CUST113,2026-08-11,Dropped Calls,Escalated,
+CMP622,CUST174,2026-09-10,Dropped Calls,Escalated,
+CMP623,CUST1948,2025-07-09,Billing/Overcharge,Open,
+CMP624,CUST038,2026-02-16,Billing/Overcharge,Resolved,42.4
+CMP625,CUST802,2026-05-20,Dropped Calls,Resolved,45.9
+CMP626,CUST593,2025-04-29,Slow Internet Speed,Resolved,35.7
+CMP627,CUST1740,2025-09-30,Dropped Calls,Resolved,7.0
+CMP628,CUST058,2026-04-02,Slow Internet Speed,Resolved,25.4
+CMP629,CUST1776,2026-04-11,Slow Internet Speed,Open,
+CMP630,CUST300,2026-09-25,Slow Internet Speed,Resolved,24.3
+CMP631,CUST1828,2025-12-15,Slow Internet Speed,Resolved,48.4
+CMP632,CUST1125,2025-06-02,Network Outage,Resolved,61.8
+CMP633,CUST545,2025-04-23,SIM/Mpesa Issue,Resolved,24.1
+CMP634,CUST251,2025-12-23,Slow Internet Speed,Resolved,50.1
+CMP635,CUST579,2025-01-12,Slow Internet Speed,Resolved,21.1
+CMP636,CUST1664,2025-02-14,Billing/Overcharge,Resolved,68.1
+CMP637,CUST990,2025-10-18,Slow Internet Speed,Resolved,58.7
+CMP638,CUST953,2025-03-20,Billing/Overcharge,Resolved,39.8
+CMP639,CUST1279,2025-09-20,Slow Internet Speed,Open,
+CMP640,CUST473,2026-05-01,Billing/Overcharge,Open,
+CMP641,CUST368,2026-09-23,Slow Internet Speed,Open,
+CMP642,CUST009,2025-06-22,Billing/Overcharge,Resolved,33.0
+CMP643,CUST770,2026-03-22,Dropped Calls,Resolved,23.0
+CMP644,CUST1678,2025-07-17,Billing/Overcharge,Resolved,23.6
+CMP645,CUST942,2025-05-07,Network Outage,Resolved,69.9
+CMP646,CUST1130,2025-03-24,Slow Internet Speed,Resolved,29.4
+CMP647,CUST1304,2026-04-26,Billing/Overcharge,Resolved,37.3
+CMP648,CUST425,2026-01-24,Slow Internet Speed,Resolved,71.2
+CMP649,CUST1565,2025-02-16,Slow Internet Speed,Resolved,47.5
+CMP650,CUST1111,2026-02-09,Billing/Overcharge,Resolved,39.3
+CMP651,CUST1328,2026-08-14,Dropped Calls,Open,
+CMP652,CUST1741,2026-10-29,SIM/Mpesa Issue,Open,
+CMP653,CUST1690,2025-08-10,Billing/Overcharge,Resolved,30.0
+CMP654,CUST470,2025-01-05,Dropped Calls,Resolved,13.9
+CMP655,CUST1896,2025-05-31,Slow Internet Speed,Resolved,26.4
+CMP656,CUST663,2026-11-17,Slow Internet Speed,Resolved,54.6
+CMP657,CUST1631,2025-10-24,Billing/Overcharge,Resolved,45.2
+CMP658,CUST798,2026-04-14,Network Outage,Resolved,54.8
+CMP659,CUST188,2025-07-12,Slow Internet Speed,Resolved,15.1
+CMP660,CUST1754,2025-11-07,SIM/Mpesa Issue,Resolved,39.8
+CMP661,CUST1766,2026-04-27,Dropped Calls,Resolved,66.8
+CMP662,CUST1725,2025-12-09,Billing/Overcharge,Escalated,
+CMP663,CUST312,2026-04-09,Billing/Overcharge,Open,
+CMP664,CUST1907,2026-10-19,Billing/Overcharge,Resolved,31.8
+CMP665,CUST1669,2026-06-10,Dropped Calls,Resolved,50.4
+CMP666,CUST494,2026-06-11,Dropped Calls,Escalated,
+CMP667,CUST1145,2026-07-08,Dropped Calls,Resolved,9.2
+CMP668,CUST262,2026-03-28,Billing/Overcharge,Resolved,70.1
+CMP669,CUST1217,2026-11-13,Billing/Overcharge,Resolved,44.0
+CMP670,CUST788,2026-09-21,Billing/Overcharge,Resolved,17.6
+CMP671,CUST1819,2026-05-23,Slow Internet Speed,Resolved,11.8
+CMP672,CUST1569,2025-08-06,Dropped Calls,Resolved,39.9
+CMP673,CUST341,2025-07-17,Network Outage,Resolved,40.0
+CMP674,CUST1099,2026-04-25,Billing/Overcharge,Resolved,7.2
+CMP675,CUST494,2025-10-02,Billing/Overcharge,Resolved,71.4
+CMP676,CUST065,2026-11-21,Dropped Calls,Resolved,65.8
+CMP677,CUST619,2026-09-12,Billing/Overcharge,Resolved,33.5
+CMP678,CUST626,2026-02-26,Slow Internet Speed,Open,
+CMP679,CUST1678,2026-05-08,Slow Internet Speed,Resolved,8.9
+CMP680,CUST979,2026-10-12,Dropped Calls,Resolved,60.0
+CMP681,CUST387,2026-07-12,Billing/Overcharge,Resolved,36.1
+CMP682,CUST1039,2026-12-02,Network Outage,Resolved,51.7
+CMP683,CUST1181,2025-09-06,Dropped Calls,Resolved,36.9
+CMP684,CUST1653,2025-12-26,SIM/Mpesa Issue,Resolved,20.0
+CMP685,CUST182,2026-04-03,Billing/Overcharge,Resolved,60.2
+CMP686,CUST688,2025-09-11,Slow Internet Speed,Resolved,70.6
+CMP687,CUST1729,2025-01-22,Slow Internet Speed,Resolved,17.9
+CMP688,CUST1042,2026-09-15,SIM/Mpesa Issue,Escalated,
+CMP689,CUST734,2025-09-30,Slow Internet Speed,Resolved,39.9
+CMP690,CUST010,2026-11-21,Billing/Overcharge,Resolved,27.9
+CMP691,CUST191,2025-02-03,Billing/Overcharge,Resolved,66.4
+CMP692,CUST731,2026-01-02,Network Outage,Resolved,36.8
+CMP693,CUST1411,2026-11-11,Dropped Calls,Resolved,63.4
+CMP694,CUST720,2026-03-29,Slow Internet Speed,Resolved,62.3
+CMP695,CUST394,2026-02-02,Billing/Overcharge,Resolved,20.3
+CMP696,CUST633,2026-01-02,Billing/Overcharge,Open,
+CMP697,CUST1864,2025-06-02,Slow Internet Speed,Resolved,57.0
+CMP698,CUST683,2026-01-06,Billing/Overcharge,Resolved,30.2
+CMP699,CUST1116,2026-05-17,Billing/Overcharge,Resolved,67.3
+CMP700,CUST640,2025-08-26,Network Outage,Resolved,36.8
+CMP701,CUST952,2025-11-17,SIM/Mpesa Issue,Resolved,59.2
+CMP702,CUST295,2026-09-06,Slow Internet Speed,Resolved,20.7
+CMP703,CUST1853,2025-05-12,Billing/Overcharge,Resolved,21.8
+CMP704,CUST1397,2025-04-18,SIM/Mpesa Issue,Resolved,42.5
+CMP705,CUST890,2026-06-14,Billing/Overcharge,Resolved,71.9
+CMP706,CUST1885,2025-05-05,Slow Internet Speed,Resolved,35.5
+CMP707,CUST553,2026-06-12,Slow Internet Speed,Resolved,11.1
+CMP708,CUST1677,2026-12-03,Billing/Overcharge,Resolved,39.0
+CMP709,CUST1009,2025-05-03,Dropped Calls,Resolved,25.2
+CMP710,CUST1498,2025-03-21,Billing/Overcharge,Resolved,40.0
+CMP711,CUST1265,2025-01-23,Dropped Calls,Resolved,39.4
+CMP712,CUST1784,2026-03-28,Billing/Overcharge,Resolved,33.1
+CMP713,CUST1786,2026-02-09,Dropped Calls,Resolved,23.5
+CMP714,CUST1593,2025-12-20,Slow Internet Speed,Resolved,14.0
+CMP715,CUST260,2025-08-30,Slow Internet Speed,Resolved,50.4
+CMP716,CUST162,2026-08-25,Dropped Calls,Open,
+CMP717,CUST1298,2025-12-25,Network Outage,Resolved,41.4
+CMP718,CUST278,2026-10-29,Slow Internet Speed,Resolved,17.2
+CMP719,CUST843,2025-10-03,Slow Internet Speed,Resolved,56.0
+CMP720,CUST1097,2026-11-16,Slow Internet Speed,Open,
+CMP721,CUST098,2025-10-28,Slow Internet Speed,Resolved,3.6
+CMP722,CUST1705,2026-02-25,Billing/Overcharge,Resolved,53.7
+CMP723,CUST594,2026-02-28,Dropped Calls,Resolved,50.9
+CMP724,CUST1174,2026-08-23,Network Outage,Resolved,58.5
+CMP725,CUST425,2026-02-07,Network Outage,Resolved,28.1
+CMP726,CUST778,2026-09-22,Network Outage,Resolved,48.0
+CMP727,CUST1884,2025-05-26,Slow Internet Speed,Resolved,59.2
+CMP728,CUST1726,2025-08-23,Billing/Overcharge,Resolved,70.6
+CMP729,CUST1815,2026-04-18,Dropped Calls,Open,
+CMP730,CUST1795,2026-03-10,Billing/Overcharge,Resolved,35.9
+CMP731,CUST1147,2026-03-24,Slow Internet Speed,Resolved,3.1
+CMP732,CUST967,2025-06-10,Billing/Overcharge,Resolved,36.4
+CMP733,CUST1224,2025-11-25,Slow Internet Speed,Resolved,42.7
+CMP734,CUST864,2026-01-08,Slow Internet Speed,Escalated,
+CMP735,CUST1725,2025-12-16,Slow Internet Speed,Resolved,62.7
+CMP736,CUST1324,2026-02-28,Dropped Calls,Resolved,63.0
+CMP737,CUST1985,2025-09-29,Dropped Calls,Resolved,32.0
+CMP738,CUST1212,2025-10-04,Billing/Overcharge,Resolved,38.1
+CMP739,CUST1945,2025-02-12,Network Outage,Resolved,33.2
+CMP740,CUST922,2026-11-10,Billing/Overcharge,Resolved,52.2
+CMP741,CUST1955,2025-07-01,Slow Internet Speed,Open,
+CMP742,CUST1741,2026-08-08,Billing/Overcharge,Resolved,29.8
+CMP743,CUST540,2025-12-16,Slow Internet Speed,Resolved,47.3
+CMP744,CUST1611,2025-06-23,Dropped Calls,Resolved,11.5
+CMP745,CUST1270,2026-11-17,Billing/Overcharge,Resolved,34.1
+CMP746,CUST396,2026-04-17,SIM/Mpesa Issue,Resolved,69.8
+CMP747,CUST115,2025-09-23,Dropped Calls,Resolved,24.7
+CMP748,CUST1019,2026-11-25,Dropped Calls,Resolved,50.0
+CMP749,CUST1835,2025-10-17,Dropped Calls,Resolved,47.0
+CMP750,CUST1756,2025-10-15,Slow Internet Speed,Resolved,61.4
+CMP751,CUST1945,2026-10-30,SIM/Mpesa Issue,Resolved,61.4
+CMP752,CUST029,2025-05-13,Billing/Overcharge,Resolved,61.9
+CMP753,CUST694,2025-09-03,Slow Internet Speed,Escalated,
+CMP754,CUST1204,2025-03-12,Slow Internet Speed,Resolved,27.7
+CMP755,CUST1793,2025-08-02,Dropped Calls,Resolved,23.1
+CMP756,CUST168,2025-01-28,Dropped Calls,Resolved,51.9
+CMP757,CUST087,2025-12-10,Billing/Overcharge,Resolved,54.8
+CMP758,CUST1331,2025-01-25,Slow Internet Speed,Resolved,62.9
+CMP759,CUST665,2026-02-22,Billing/Overcharge,Resolved,3.1
+CMP760,CUST1553,2025-01-27,Slow Internet Speed,Resolved,5.4
+CMP761,CUST1031,2025-11-13,SIM/Mpesa Issue,Resolved,45.6
+CMP762,CUST746,2025-08-25,Slow Internet Speed,Escalated,
+CMP763,CUST442,2025-01-08,Slow Internet Speed,Resolved,66.3
+CMP764,CUST734,2025-08-20,Slow Internet Speed,Resolved,71.8
+CMP765,CUST070,2026-01-02,Network Outage,Resolved,53.9
+CMP766,CUST607,2025-01-14,Slow Internet Speed,Resolved,31.5
+CMP767,CUST328,2025-09-15,Billing/Overcharge,Resolved,7.5
+CMP768,CUST1821,2026-02-28,Network Outage,Escalated,
+CMP769,CUST1580,2026-05-06,Network Outage,Resolved,45.8
+CMP770,CUST713,2025-07-14,Dropped Calls,Resolved,62.9
+CMP771,CUST052,2026-02-16,Billing/Overcharge,Resolved,32.2
+CMP772,CUST543,2025-01-26,Dropped Calls,Resolved,50.1
+CMP773,CUST302,2025-08-05,Slow Internet Speed,Resolved,65.1
+CMP774,CUST1011,2026-02-15,Slow Internet Speed,Open,
+CMP775,CUST1716,2025-02-28,Slow Internet Speed,Resolved,3.8
+CMP776,CUST942,2025-08-04,Dropped Calls,Resolved,57.4
+CMP777,CUST230,2025-09-06,Network Outage,Resolved,21.5
+CMP778,CUST029,2026-09-26,Slow Internet Speed,Resolved,27.3
+CMP779,CUST720,2026-09-13,Network Outage,Open,
+CMP780,CUST869,2026-01-17,Dropped Calls,Resolved,10.9
+CMP781,CUST840,2026-10-03,Billing/Overcharge,Resolved,38.5
+CMP782,CUST1477,2025-03-07,SIM/Mpesa Issue,Resolved,41.0
+CMP783,CUST1636,2026-10-17,Slow Internet Speed,Resolved,57.2
+CMP784,CUST1852,2026-04-01,Network Outage,Resolved,12.7
+CMP785,CUST978,2025-09-26,Dropped Calls,Resolved,6.1
+CMP786,CUST515,2025-06-03,SIM/Mpesa Issue,Open,
+CMP787,CUST1762,2025-03-29,Network Outage,Open,
+CMP788,CUST1349,2025-04-27,Billing/Overcharge,Open,
+CMP789,CUST584,2026-05-28,Network Outage,Escalated,
+CMP790,CUST436,2026-06-01,Slow Internet Speed,Escalated,
+CMP791,CUST037,2026-03-01,Slow Internet Speed,Resolved,62.8
+CMP792,CUST588,2026-11-12,Billing/Overcharge,Resolved,44.8
+CMP793,CUST402,2025-02-22,Dropped Calls,Resolved,17.7
+CMP794,CUST1115,2025-05-27,Slow Internet Speed,Resolved,65.8
+CMP795,CUST1607,2026-04-05,Dropped Calls,Open,
+CMP796,CUST1899,2026-04-02,Dropped Calls,Resolved,10.7
+CMP797,CUST1583,2026-07-23,Slow Internet Speed,Open,
+CMP798,CUST1747,2025-11-24,Billing/Overcharge,Resolved,33.5
+CMP799,CUST1256,2025-09-23,Billing/Overcharge,Escalated,
+CMP800,CUST114,2025-12-09,Billing/Overcharge,Open,
+CMP801,CUST722,2026-01-02,Slow Internet Speed,Resolved,18.7
+CMP802,CUST868,2026-08-31,Slow Internet Speed,Resolved,18.8
+CMP803,CUST1864,2025-09-19,SIM/Mpesa Issue,Escalated,
+CMP804,CUST1181,2025-12-09,Dropped Calls,Resolved,1.2
+CMP805,CUST786,2026-03-24,Dropped Calls,Escalated,
+CMP806,CUST837,2026-07-02,Billing/Overcharge,Escalated,
+CMP807,CUST1853,2026-09-19,Dropped Calls,Open,
+CMP808,CUST957,2026-07-26,Network Outage,Open,
+CMP809,CUST1662,2025-07-08,Slow Internet Speed,Resolved,58.0
+CMP810,CUST1925,2026-06-07,Billing/Overcharge,Resolved,64.9
+CMP811,CUST169,2025-05-04,SIM/Mpesa Issue,Resolved,48.9
+CMP812,CUST1177,2025-01-15,Dropped Calls,Resolved,11.8
+CMP813,CUST833,2025-10-05,Network Outage,Escalated,
+CMP814,CUST749,2025-07-26,Billing/Overcharge,Resolved,32.1
+CMP815,CUST1099,2025-09-16,Slow Internet Speed,Open,
+CMP816,CUST718,2026-08-20,Slow Internet Speed,Resolved,25.2
+CMP817,CUST1833,2026-03-07,Slow Internet Speed,Open,
+CMP818,CUST1902,2026-01-19,SIM/Mpesa Issue,Resolved,42.5
+CMP819,CUST1971,2026-11-22,SIM/Mpesa Issue,Resolved,46.2
+CMP820,CUST1993,2025-06-28,Network Outage,Resolved,30.8
+CMP821,CUST689,2025-04-20,Billing/Overcharge,Resolved,18.4
+CMP822,CUST559,2025-05-17,Billing/Overcharge,Resolved,60.9
+CMP823,CUST901,2026-05-09,Network Outage,Resolved,14.7
+CMP824,CUST1432,2026-05-07,Slow Internet Speed,Resolved,28.0
+CMP825,CUST838,2026-10-02,Billing/Overcharge,Open,
+CMP826,CUST465,2025-06-30,Dropped Calls,Escalated,
+CMP827,CUST1724,2026-10-24,Slow Internet Speed,Resolved,35.0
+CMP828,CUST1147,2026-11-07,Slow Internet Speed,Open,
+CMP829,CUST331,2025-07-02,Slow Internet Speed,Resolved,17.5
+CMP830,CUST542,2025-04-07,Billing/Overcharge,Resolved,41.4
+CMP831,CUST1164,2025-06-25,Network Outage,Escalated,
+CMP832,CUST143,2025-03-26,Dropped Calls,Resolved,41.6
+CMP833,CUST654,2026-04-15,Dropped Calls,Resolved,71.5
+CMP834,CUST1160,2026-01-26,Slow Internet Speed,Open,
+CMP835,CUST624,2025-11-21,Billing/Overcharge,Resolved,21.6
+CMP836,CUST1328,2025-09-02,Network Outage,Resolved,70.4
+CMP837,CUST909,2026-06-18,Network Outage,Resolved,47.6
+CMP838,CUST1820,2025-02-27,SIM/Mpesa Issue,Resolved,20.1
+CMP839,CUST1876,2026-08-02,Slow Internet Speed,Resolved,41.0
+CMP840,CUST561,2025-07-04,Dropped Calls,Open,
+CMP841,CUST1562,2025-10-29,SIM/Mpesa Issue,Open,
+CMP842,CUST440,2026-09-16,SIM/Mpesa Issue,Open,
+CMP843,CUST809,2025-11-14,Billing/Overcharge,Resolved,49.5
+CMP844,CUST1896,2026-10-15,Billing/Overcharge,Resolved,53.7
+CMP845,CUST1704,2026-09-28,Billing/Overcharge,Resolved,4.0
+CMP846,CUST382,2026-02-07,Dropped Calls,Resolved,43.9
+CMP847,CUST765,2026-11-05,Billing/Overcharge,Resolved,36.0
+CMP848,CUST1047,2025-10-28,Slow Internet Speed,Escalated,
+CMP849,CUST189,2026-07-15,Network Outage,Resolved,65.1
+CMP850,CUST527,2026-07-10,Billing/Overcharge,Resolved,21.0
+CMP851,CUST513,2025-09-21,SIM/Mpesa Issue,Open,
+CMP852,CUST1532,2026-01-29,Slow Internet Speed,Resolved,57.6
+CMP853,CUST210,2025-08-30,Billing/Overcharge,Resolved,43.9
+CMP854,CUST1585,2025-01-09,Slow Internet Speed,Escalated,
+CMP855,CUST457,2025-02-28,Slow Internet Speed,Resolved,25.7
+CMP856,CUST1661,2026-11-15,Dropped Calls,Escalated,
+CMP857,CUST1346,2025-12-06,Billing/Overcharge,Open,
+CMP858,CUST562,2026-09-15,SIM/Mpesa Issue,Resolved,46.0
+CMP859,CUST333,2025-08-25,Billing/Overcharge,Resolved,44.9
+CMP860,CUST1038,2025-10-21,Billing/Overcharge,Escalated,
+CMP861,CUST1225,2025-03-15,SIM/Mpesa Issue,Open,
+CMP862,CUST538,2025-03-02,Slow Internet Speed,Open,
+CMP863,CUST480,2025-01-29,Dropped Calls,Resolved,49.0
+CMP864,CUST899,2026-06-27,SIM/Mpesa Issue,Resolved,52.0
+CMP865,CUST402,2026-08-25,Slow Internet Speed,Resolved,47.6
+CMP866,CUST469,2026-09-28,Slow Internet Speed,Resolved,60.4
+CMP867,CUST1311,2025-11-22,Slow Internet Speed,Resolved,45.4
+CMP868,CUST1240,2025-08-28,Billing/Overcharge,Resolved,65.1
+CMP869,CUST1314,2025-05-25,Slow Internet Speed,Open,
+CMP870,CUST298,2025-08-28,Billing/Overcharge,Resolved,46.7
+CMP871,CUST1349,2026-09-20,Dropped Calls,Resolved,22.6
+CMP872,CUST703,2025-11-06,Slow Internet Speed,Resolved,32.0
+CMP873,CUST544,2026-01-14,Billing/Overcharge,Resolved,41.9
+CMP874,CUST1919,2026-09-29,Billing/Overcharge,Resolved,52.9
+CMP875,CUST725,2026-07-24,Dropped Calls,Resolved,6.9
+CMP876,CUST1774,2026-06-15,Dropped Calls,Resolved,21.6
+CMP877,CUST1563,2026-09-25,Billing/Overcharge,Resolved,53.9
+CMP878,CUST1249,2025-10-24,Slow Internet Speed,Escalated,
+CMP879,CUST899,2025-02-15,Billing/Overcharge,Resolved,13.1
+CMP880,CUST1235,2025-02-20,Slow Internet Speed,Resolved,9.9
+CMP881,CUST1017,2025-04-08,Network Outage,Escalated,
+CMP882,CUST1025,2025-01-03,Dropped Calls,Resolved,39.1
+CMP883,CUST237,2025-03-04,Billing/Overcharge,Resolved,70.0
+CMP884,CUST1400,2026-02-26,Billing/Overcharge,Open,
+CMP885,CUST324,2025-05-25,Billing/Overcharge,Resolved,38.5
+CMP886,CUST826,2026-01-13,Dropped Calls,Resolved,65.8
+CMP887,CUST219,2025-09-03,SIM/Mpesa Issue,Resolved,59.9
+CMP888,CUST183,2025-09-07,Dropped Calls,Resolved,18.9
+CMP889,CUST1013,2025-03-04,Billing/Overcharge,Resolved,59.5
+CMP890,CUST234,2026-08-12,Slow Internet Speed,Resolved,35.0
+CMP891,CUST1111,2025-01-09,Slow Internet Speed,Resolved,58.2
+CMP892,CUST580,2026-11-01,Billing/Overcharge,Resolved,53.9
+CMP893,CUST1172,2025-01-24,Slow Internet Speed,Resolved,24.7
+CMP894,CUST652,2026-11-27,Dropped Calls,Resolved,8.7
+CMP895,CUST1856,2025-07-02,Slow Internet Speed,Open,
+CMP896,CUST095,2026-02-08,Slow Internet Speed,Resolved,69.3
+CMP897,CUST1609,2026-07-16,Billing/Overcharge,Open,
+CMP898,CUST717,2025-06-09,Billing/Overcharge,Resolved,10.6
+CMP899,CUST930,2025-05-15,Billing/Overcharge,Resolved,69.6
+CMP900,CUST737,2025-09-18,Slow Internet Speed,Open,
+CMP901,CUST1704,2026-10-01,Billing/Overcharge,Resolved,62.0
+CMP902,CUST758,2026-01-19,Slow Internet Speed,Escalated,
+CMP903,CUST430,2026-10-11,SIM/Mpesa Issue,Resolved,52.3
+CMP904,CUST158,2025-10-09,Dropped Calls,Resolved,70.6
+CMP905,CUST943,2026-04-10,Slow Internet Speed,Resolved,69.7
+CMP906,CUST1659,2025-10-13,Billing/Overcharge,Resolved,58.0
+CMP907,CUST942,2025-09-18,Slow Internet Speed,Escalated,
+CMP908,CUST1174,2025-06-20,Slow Internet Speed,Resolved,26.7
+CMP909,CUST1031,2026-10-22,Slow Internet Speed,Open,
+CMP910,CUST1779,2026-01-03,Slow Internet Speed,Resolved,57.0
+CMP911,CUST1572,2025-05-16,Dropped Calls,Escalated,
+CMP912,CUST209,2025-08-12,SIM/Mpesa Issue,Resolved,1.5
+CMP913,CUST521,2026-08-11,Slow Internet Speed,Resolved,38.9
+CMP914,CUST1323,2026-08-25,SIM/Mpesa Issue,Open,
+CMP915,CUST132,2025-07-07,Network Outage,Resolved,33.0
+CMP916,CUST1062,2025-10-03,Dropped Calls,Escalated,
+CMP917,CUST924,2025-12-10,Slow Internet Speed,Resolved,48.6
+CMP918,CUST1618,2025-09-29,Slow Internet Speed,Escalated,
+CMP919,CUST453,2026-10-23,Dropped Calls,Resolved,48.6
+CMP920,CUST757,2026-09-28,Network Outage,Resolved,42.3
+CMP921,CUST258,2026-05-15,Slow Internet Speed,Resolved,59.3
+CMP922,CUST779,2025-03-27,Billing/Overcharge,Resolved,67.7
+CMP923,CUST158,2026-08-20,Dropped Calls,Resolved,8.2
+CMP924,CUST172,2025-10-04,Slow Internet Speed,Resolved,17.2
+CMP925,CUST859,2026-11-15,Billing/Overcharge,Resolved,2.3
+CMP926,CUST1904,2025-12-10,Dropped Calls,Resolved,63.7
+CMP927,CUST1039,2025-03-22,Slow Internet Speed,Open,
+CMP928,CUST728,2025-05-06,Slow Internet Speed,Resolved,40.6
+CMP929,CUST1235,2026-01-24,Slow Internet Speed,Resolved,65.9
+CMP930,CUST1448,2026-01-30,Dropped Calls,Resolved,16.3
+CMP931,CUST182,2025-03-11,Network Outage,Resolved,5.0
+CMP932,CUST1921,2026-10-31,Billing/Overcharge,Open,
+CMP933,CUST1460,2026-09-25,Billing/Overcharge,Resolved,59.4
+CMP934,CUST668,2026-02-27,SIM/Mpesa Issue,Resolved,65.5
+CMP935,CUST1864,2025-05-14,SIM/Mpesa Issue,Escalated,
+CMP936,CUST918,2025-01-06,Billing/Overcharge,Open,
+CMP937,CUST956,2025-12-06,Dropped Calls,Resolved,22.1
+CMP938,CUST1817,2025-06-04,Billing/Overcharge,Resolved,29.7
+CMP939,CUST251,2025-01-15,Slow Internet Speed,Resolved,10.5
+CMP940,CUST1746,2025-03-29,Slow Internet Speed,Resolved,68.2
+CMP941,CUST265,2025-08-14,Billing/Overcharge,Resolved,22.3
+CMP942,CUST1672,2025-03-08,SIM/Mpesa Issue,Resolved,35.7
+CMP943,CUST171,2026-09-21,Billing/Overcharge,Resolved,7.4
+CMP944,CUST1461,2025-11-28,Billing/Overcharge,Resolved,63.9
+CMP945,CUST1046,2025-04-24,Dropped Calls,Escalated,
+CMP946,CUST511,2025-01-09,Billing/Overcharge,Open,
+CMP947,CUST1337,2025-12-11,Billing/Overcharge,Open,
+CMP948,CUST1282,2026-05-15,Dropped Calls,Resolved,10.2
+CMP949,CUST1149,2026-03-19,Dropped Calls,Resolved,32.9
+CMP950,CUST121,2026-06-19,Dropped Calls,Open,
+CMP951,CUST1253,2026-07-04,Slow Internet Speed,Resolved,48.4
+CMP952,CUST1891,2026-04-12,Slow Internet Speed,Resolved,53.6
+CMP953,CUST966,2025-01-15,SIM/Mpesa Issue,Resolved,68.1
+CMP954,CUST1291,2026-09-19,Slow Internet Speed,Resolved,30.5
+CMP955,CUST343,2026-11-21,Billing/Overcharge,Open,
+CMP956,CUST107,2026-01-13,Billing/Overcharge,Resolved,53.6
+CMP957,CUST1999,2026-08-09,Slow Internet Speed,Resolved,11.5
+CMP958,CUST1207,2026-06-09,Dropped Calls,Open,
+CMP959,CUST787,2025-03-10,Slow Internet Speed,Open,
+CMP960,CUST1843,2025-06-22,Dropped Calls,Resolved,30.2
+CMP961,CUST170,2026-10-30,Slow Internet Speed,Open,
+CMP962,CUST664,2026-03-23,Slow Internet Speed,Resolved,7.6
+CMP963,CUST1034,2025-05-19,Slow Internet Speed,Resolved,35.5
+CMP964,CUST1532,2025-10-08,Network Outage,Open,
+CMP965,CUST993,2025-02-06,Slow Internet Speed,Resolved,29.7
+CMP966,CUST466,2026-02-06,Dropped Calls,Resolved,68.5
+CMP967,CUST429,2026-07-17,Billing/Overcharge,Open,
+CMP968,CUST1682,2026-01-31,Slow Internet Speed,Resolved,2.8
+CMP969,CUST621,2026-01-21,Slow Internet Speed,Resolved,27.0
+CMP970,CUST1107,2025-05-09,Dropped Calls,Open,
+CMP971,CUST1624,2025-09-30,Slow Internet Speed,Resolved,32.2
+CMP972,CUST025,2025-10-07,SIM/Mpesa Issue,Resolved,68.5
+CMP973,CUST1320,2025-06-14,Billing/Overcharge,Resolved,61.7
+CMP974,CUST511,2026-07-02,Slow Internet Speed,Resolved,7.6
+CMP975,CUST1599,2025-06-06,Slow Internet Speed,Resolved,49.5
+CMP976,CUST1215,2025-07-31,Billing/Overcharge,Open,
+CMP977,CUST447,2025-02-20,Billing/Overcharge,Resolved,39.4
+CMP978,CUST960,2025-07-07,Billing/Overcharge,Resolved,70.4
+CMP979,CUST1929,2026-09-14,Network Outage,Resolved,26.1
+CMP980,CUST035,2025-03-13,Dropped Calls,Resolved,29.0
+CMP981,CUST1180,2025-09-04,Network Outage,Resolved,14.1
+CMP982,CUST1500,2026-07-14,Slow Internet Speed,Resolved,9.2
+CMP983,CUST397,2026-10-24,Billing/Overcharge,Escalated,
+CMP984,CUST1641,2025-01-25,SIM/Mpesa Issue,Resolved,61.1
+CMP985,CUST855,2025-03-22,Slow Internet Speed,Resolved,33.0
+CMP986,CUST1490,2025-09-30,Billing/Overcharge,Resolved,47.9
+CMP987,CUST1740,2025-08-03,Slow Internet Speed,Resolved,46.4
+CMP988,CUST1114,2025-10-07,Network Outage,Resolved,43.2
+CMP989,CUST1280,2026-05-05,Slow Internet Speed,Open,
+CMP990,CUST244,2026-01-22,Network Outage,Open,
+CMP991,CUST1301,2025-09-28,Network Outage,Resolved,2.0
+CMP992,CUST312,2025-09-10,Dropped Calls,Resolved,56.8
+CMP993,CUST1929,2025-01-02,Billing/Overcharge,Resolved,17.9
+CMP994,CUST1654,2026-10-15,Dropped Calls,Resolved,9.5
+CMP995,CUST814,2025-07-10,Dropped Calls,Resolved,40.9
+CMP996,CUST1402,2025-09-26,Slow Internet Speed,Escalated,
+CMP997,CUST1173,2026-03-28,Slow Internet Speed,Open,
+CMP998,CUST879,2025-07-31,Slow Internet Speed,Open,
+CMP999,CUST343,2025-12-04,Billing/Overcharge,Open,
+CMP1000,CUST1833,2025-08-28,Billing/Overcharge,Resolved,5.4
+CMP1001,CUST1094,2026-05-28,Slow Internet Speed,Resolved,55.2
+CMP1002,CUST575,2025-06-24,SIM/Mpesa Issue,Resolved,15.3
+CMP1003,CUST029,2025-04-17,Slow Internet Speed,Resolved,15.9
+CMP1004,CUST1601,2025-09-06,Billing/Overcharge,Resolved,62.7
+CMP1005,CUST1673,2026-06-14,Slow Internet Speed,Resolved,24.0
+CMP1006,CUST1475,2025-09-29,Slow Internet Speed,Resolved,11.1
+CMP1007,CUST631,2026-11-30,Billing/Overcharge,Resolved,64.9
+CMP1008,CUST905,2025-02-12,Dropped Calls,Resolved,0.7
+CMP1009,CUST280,2026-07-27,Billing/Overcharge,Resolved,61.9
+CMP1010,CUST1516,2025-08-24,Dropped Calls,Resolved,10.8
+CMP1011,CUST1500,2025-11-11,Billing/Overcharge,Resolved,9.8
+CMP1012,CUST1818,2026-06-04,Slow Internet Speed,Escalated,
+CMP1013,CUST1783,2026-04-30,Slow Internet Speed,Resolved,18.4
+CMP1014,CUST272,2025-04-02,Slow Internet Speed,Escalated,
+CMP1015,CUST199,2025-06-25,Slow Internet Speed,Resolved,13.0
+CMP1016,CUST1553,2026-09-25,Billing/Overcharge,Resolved,47.8
+CMP1017,CUST1520,2026-06-15,Billing/Overcharge,Escalated,
+CMP1018,CUST997,2026-03-15,Network Outage,Resolved,2.3
+CMP1019,CUST742,2026-04-18,Slow Internet Speed,Resolved,1.6
+CMP1020,CUST1058,2026-09-06,Slow Internet Speed,Resolved,57.0
+CMP1021,CUST275,2026-06-11,Billing/Overcharge,Resolved,17.5
+CMP1022,CUST1672,2025-12-09,Slow Internet Speed,Resolved,23.6
+CMP1023,CUST1969,2025-01-31,Network Outage,Resolved,13.0
+CMP1024,CUST1175,2025-04-09,Dropped Calls,Resolved,4.2
+CMP1025,CUST1808,2025-04-25,SIM/Mpesa Issue,Open,
+CMP1026,CUST698,2025-08-10,Slow Internet Speed,Resolved,53.5
+CMP1027,CUST654,2025-06-19,Slow Internet Speed,Escalated,
+CMP1028,CUST594,2026-08-17,Slow Internet Speed,Resolved,38.1
+CMP1029,CUST1137,2025-01-31,Billing/Overcharge,Resolved,53.8
+CMP1030,CUST1113,2026-09-15,Slow Internet Speed,Resolved,34.6
+CMP1031,CUST1085,2025-11-27,Dropped Calls,Resolved,56.1
+CMP1032,CUST1591,2025-12-04,Slow Internet Speed,Resolved,37.2
+CMP1033,CUST1872,2025-09-29,Dropped Calls,Resolved,8.3
+CMP1034,CUST1999,2025-08-24,Billing/Overcharge,Resolved,36.5
+CMP1035,CUST300,2025-03-01,Network Outage,Resolved,68.1
+CMP1036,CUST1459,2025-03-12,Slow Internet Speed,Resolved,3.6
+CMP1037,CUST793,2025-05-23,Billing/Overcharge,Open,
+CMP1038,CUST1248,2025-12-03,Slow Internet Speed,Resolved,56.5
+CMP1039,CUST1561,2025-05-01,Slow Internet Speed,Resolved,62.5
+CMP1040,CUST1340,2026-09-24,Billing/Overcharge,Resolved,37.8
+CMP1041,CUST1305,2026-04-05,Billing/Overcharge,Resolved,33.3
+CMP1042,CUST1215,2025-03-16,Dropped Calls,Open,
+CMP1043,CUST228,2025-05-02,Network Outage,Resolved,69.4
+CMP1044,CUST968,2025-04-03,Billing/Overcharge,Resolved,4.8
+CMP1045,CUST1844,2026-11-03,Slow Internet Speed,Resolved,34.7
+CMP1046,CUST612,2026-01-03,Billing/Overcharge,Resolved,29.2
+CMP1047,CUST1145,2026-04-14,Dropped Calls,Resolved,49.6
+CMP1048,CUST1789,2026-09-10,Dropped Calls,Resolved,35.6
+CMP1049,CUST104,2025-11-30,Slow Internet Speed,Open,
+CMP1050,CUST336,2026-07-14,Slow Internet Speed,Escalated,
+CMP1051,CUST1488,2025-03-02,Slow Internet Speed,Resolved,65.5
+CMP1052,CUST134,2025-11-03,Billing/Overcharge,Resolved,5.8
+CMP1053,CUST1958,2025-07-27,Dropped Calls,Resolved,6.3
+CMP1054,CUST526,2025-02-26,Dropped Calls,Resolved,44.0
+CMP1055,CUST729,2025-09-06,SIM/Mpesa Issue,Resolved,5.2
+CMP1056,CUST1388,2025-11-29,Slow Internet Speed,Open,
+CMP1057,CUST348,2025-01-30,Billing/Overcharge,Open,
+CMP1058,CUST518,2025-10-31,Slow Internet Speed,Escalated,
+CMP1059,CUST1280,2026-11-08,Slow Internet Speed,Resolved,20.2
+CMP1060,CUST933,2026-08-18,SIM/Mpesa Issue,Resolved,45.8
+CMP1061,CUST842,2026-06-02,Billing/Overcharge,Open,
+CMP1062,CUST1774,2026-10-28,Billing/Overcharge,Resolved,39.7
+CMP1063,CUST903,2025-06-06,Billing/Overcharge,Resolved,23.8
+CMP1064,CUST075,2026-06-16,Dropped Calls,Resolved,71.6
+CMP1065,CUST1804,2025-09-09,SIM/Mpesa Issue,Resolved,38.4
+CMP1066,CUST009,2025-02-06,Dropped Calls,Resolved,32.9
+CMP1067,CUST1967,2025-01-12,Network Outage,Resolved,43.8
+CMP1068,CUST389,2026-01-05,Slow Internet Speed,Resolved,7.6
+CMP1069,CUST1946,2026-09-08,Slow Internet Speed,Resolved,50.7
+CMP1070,CUST219,2025-08-08,Billing/Overcharge,Resolved,61.5
+CMP1071,CUST255,2025-01-18,Network Outage,Resolved,47.0
+CMP1072,CUST106,2025-07-13,Billing/Overcharge,Resolved,55.5
+CMP1073,CUST1071,2025-01-30,Billing/Overcharge,Resolved,52.0
+CMP1074,CUST040,2025-05-20,Billing/Overcharge,Resolved,15.9
+CMP1075,CUST1276,2025-07-16,Slow Internet Speed,Resolved,32.8
+CMP1076,CUST1998,2026-03-15,Slow Internet Speed,Resolved,16.8
+CMP1077,CUST1469,2025-10-22,Slow Internet Speed,Resolved,24.7
+CMP1078,CUST1352,2026-03-26,Network Outage,Resolved,32.9
+CMP1079,CUST769,2026-09-06,Dropped Calls,Resolved,30.2
+CMP1080,CUST1450,2025-09-21,Slow Internet Speed,Resolved,7.3
+CMP1081,CUST1568,2026-07-15,Slow Internet Speed,Resolved,31.0
+CMP1082,CUST966,2026-03-09,Billing/Overcharge,Resolved,48.1
+CMP1083,CUST314,2025-01-06,Dropped Calls,Resolved,27.3
+CMP1084,CUST1824,2026-08-10,Slow Internet Speed,Resolved,11.4
+CMP1085,CUST1020,2026-03-19,Slow Internet Speed,Resolved,66.5
+CMP1086,CUST046,2025-12-17,Slow Internet Speed,Resolved,5.3
+CMP1087,CUST581,2025-01-10,Network Outage,Open,
+CMP1088,CUST383,2025-12-23,Billing/Overcharge,Resolved,60.0
+CMP1089,CUST405,2025-07-08,Slow Internet Speed,Resolved,7.2
+CMP1090,CUST1007,2025-04-22,Slow Internet Speed,Resolved,7.4
+CMP1091,CUST1371,2025-01-22,Dropped Calls,Resolved,53.3
+CMP1092,CUST1934,2026-11-04,Network Outage,Resolved,58.5
+CMP1093,CUST681,2026-07-29,Network Outage,Resolved,40.3
+CMP1094,CUST1273,2026-01-28,Slow Internet Speed,Resolved,42.4
+CMP1095,CUST313,2025-06-08,Slow Internet Speed,Resolved,40.7
+CMP1096,CUST227,2025-08-01,Dropped Calls,Resolved,24.1
+CMP1097,CUST1072,2026-06-07,Network Outage,Resolved,9.2
+CMP1098,CUST1398,2026-04-21,Slow Internet Speed,Resolved,25.8
+CMP1099,CUST1881,2025-12-11,Billing/Overcharge,Resolved,48.1
+CMP1100,CUST1586,2025-11-13,SIM/Mpesa Issue,Resolved,54.1
+CMP1101,CUST1816,2026-04-10,Billing/Overcharge,Resolved,62.6
+CMP1102,CUST603,2025-03-03,Network Outage,Resolved,52.1
+CMP1103,CUST711,2025-04-10,Billing/Overcharge,Open,
+CMP1104,CUST1242,2026-12-03,Slow Internet Speed,Escalated,
+CMP1105,CUST1467,2026-02-27,Network Outage,Resolved,69.7
+CMP1106,CUST1473,2025-07-22,Slow Internet Speed,Open,
+CMP1107,CUST1436,2025-03-17,Network Outage,Resolved,43.4
+CMP1108,CUST1557,2026-10-06,Dropped Calls,Resolved,25.6
+CMP1109,CUST1445,2026-06-17,Billing/Overcharge,Resolved,41.8
+CMP1110,CUST272,2025-10-21,Billing/Overcharge,Resolved,15.7
+CMP1111,CUST1862,2026-06-01,Dropped Calls,Resolved,47.5
+CMP1112,CUST1941,2026-01-21,Dropped Calls,Resolved,16.5
+CMP1113,CUST438,2026-03-19,Billing/Overcharge,Open,
+CMP1114,CUST637,2026-11-06,Dropped Calls,Open,
+CMP1115,CUST1282,2025-05-04,Slow Internet Speed,Resolved,8.2
+CMP1116,CUST1808,2025-02-04,Slow Internet Speed,Resolved,60.9
+CMP1117,CUST1807,2026-06-10,Slow Internet Speed,Resolved,26.8
+CMP1118,CUST893,2025-10-24,Dropped Calls,Open,
+CMP1119,CUST1296,2025-12-09,Slow Internet Speed,Resolved,55.0
+CMP1120,CUST1760,2025-04-07,Slow Internet Speed,Resolved,41.5
+CMP1121,CUST1765,2025-07-24,Dropped Calls,Resolved,58.2
+CMP1122,CUST1604,2026-06-21,Dropped Calls,Resolved,60.9
+CMP1123,CUST698,2026-08-17,Slow Internet Speed,Resolved,70.2
+CMP1124,CUST1621,2025-09-09,Slow Internet Speed,Resolved,59.0
+CMP1125,CUST795,2025-05-29,Billing/Overcharge,Resolved,44.4
+CMP1126,CUST792,2026-05-01,Dropped Calls,Resolved,46.5
+CMP1127,CUST198,2026-08-24,SIM/Mpesa Issue,Open,
+CMP1128,CUST162,2025-03-05,SIM/Mpesa Issue,Resolved,2.4
+CMP1129,CUST1958,2026-09-21,Slow Internet Speed,Resolved,66.9
+CMP1130,CUST1451,2025-05-20,Billing/Overcharge,Resolved,59.8
+CMP1131,CUST1234,2025-01-31,Billing/Overcharge,Open,
+CMP1132,CUST277,2026-08-11,Network Outage,Resolved,19.6
+CMP1133,CUST975,2026-05-15,Network Outage,Resolved,13.4
+CMP1134,CUST158,2025-06-08,Billing/Overcharge,Resolved,50.7
+CMP1135,CUST041,2026-10-05,Slow Internet Speed,Resolved,22.6
+CMP1136,CUST1786,2026-05-21,Billing/Overcharge,Open,
+CMP1137,CUST1016,2025-08-07,Slow Internet Speed,Open,
+CMP1138,CUST1286,2025-02-16,Slow Internet Speed,Resolved,24.8
+CMP1139,CUST1982,2026-02-09,Network Outage,Open,
+CMP1140,CUST421,2025-01-21,SIM/Mpesa Issue,Resolved,0.9
+CMP1141,CUST1039,2026-04-08,Dropped Calls,Open,
+CMP1142,CUST018,2025-01-30,Dropped Calls,Resolved,62.7
+CMP1143,CUST522,2025-07-16,Slow Internet Speed,Resolved,41.0
+CMP1144,CUST579,2025-06-29,Billing/Overcharge,Resolved,29.2
+CMP1145,CUST1371,2026-09-14,Billing/Overcharge,Resolved,10.6
+CMP1146,CUST1880,2025-09-15,Billing/Overcharge,Resolved,45.8
+CMP1147,CUST766,2025-03-09,Billing/Overcharge,Resolved,2.7
+CMP1148,CUST1086,2026-07-24,Slow Internet Speed,Open,
+CMP1149,CUST1988,2025-05-10,Billing/Overcharge,Open,
+CMP1150,CUST907,2026-11-04,Network Outage,Resolved,53.8
+CMP1151,CUST1374,2025-04-21,Network Outage,Resolved,15.9
+CMP1152,CUST192,2025-08-08,Slow Internet Speed,Escalated,
+CMP1153,CUST1522,2026-08-02,Network Outage,Resolved,30.5
+CMP1154,CUST385,2025-08-10,Billing/Overcharge,Resolved,24.9
+CMP1155,CUST1352,2026-02-27,SIM/Mpesa Issue,Escalated,
+CMP1156,CUST1355,2026-05-22,Slow Internet Speed,Resolved,27.0
+CMP1157,CUST1827,2026-02-08,Dropped Calls,Resolved,52.1
+CMP1158,CUST1807,2026-02-28,Network Outage,Resolved,56.0
+CMP1159,CUST1392,2025-10-24,Billing/Overcharge,Resolved,41.1
+CMP1160,CUST265,2025-04-28,Billing/Overcharge,Resolved,6.6
+CMP1161,CUST1452,2026-10-16,Slow Internet Speed,Resolved,4.3
+CMP1162,CUST1704,2026-05-26,Slow Internet Speed,Resolved,11.8
+CMP1163,CUST716,2025-11-13,Network Outage,Resolved,44.7
+CMP1164,CUST014,2026-07-09,Slow Internet Speed,Resolved,48.7
+CMP1165,CUST1336,2026-12-08,SIM/Mpesa Issue,Resolved,20.0
+CMP1166,CUST006,2026-01-13,Billing/Overcharge,Escalated,
+CMP1167,CUST205,2025-09-16,Billing/Overcharge,Resolved,47.8
+CMP1168,CUST787,2026-05-19,Dropped Calls,Open,
+CMP1169,CUST1991,2026-10-16,Billing/Overcharge,Resolved,35.2
+CMP1170,CUST656,2025-04-30,Billing/Overcharge,Open,
+CMP1171,CUST1980,2025-07-20,SIM/Mpesa Issue,Resolved,32.1
+CMP1172,CUST285,2026-11-04,Network Outage,Open,
+CMP1173,CUST1329,2026-06-29,Dropped Calls,Resolved,20.0
+CMP1174,CUST1218,2026-10-18,SIM/Mpesa Issue,Resolved,54.5
+CMP1175,CUST609,2026-03-31,Slow Internet Speed,Open,
+CMP1176,CUST1888,2025-03-25,Dropped Calls,Escalated,
+CMP1177,CUST497,2025-08-08,Slow Internet Speed,Resolved,8.6
+CMP1178,CUST1665,2025-03-01,Dropped Calls,Resolved,31.2
+CMP1179,CUST1017,2026-03-20,Slow Internet Speed,Resolved,20.8
+CMP1180,CUST1914,2025-06-16,Dropped Calls,Resolved,49.0
+CMP1181,CUST1154,2025-11-04,Slow Internet Speed,Resolved,35.3
+CMP1182,CUST558,2025-08-06,Network Outage,Resolved,48.2
+CMP1183,CUST1277,2026-02-27,SIM/Mpesa Issue,Resolved,3.7
+CMP1184,CUST1384,2026-09-06,Billing/Overcharge,Resolved,28.8
+CMP1185,CUST166,2025-10-11,Slow Internet Speed,Resolved,43.4
+CMP1186,CUST1502,2025-07-19,Billing/Overcharge,Resolved,1.0
+CMP1187,CUST892,2026-07-06,Slow Internet Speed,Resolved,22.1
+CMP1188,CUST1691,2025-09-10,Billing/Overcharge,Resolved,15.6
+CMP1189,CUST1874,2026-05-31,Billing/Overcharge,Resolved,10.3
+CMP1190,CUST040,2026-10-17,Slow Internet Speed,Resolved,18.8
+CMP1191,CUST1796,2026-10-23,Dropped Calls,Resolved,24.0
+CMP1192,CUST1552,2025-12-01,Slow Internet Speed,Resolved,1.1
+CMP1193,CUST253,2026-07-17,Network Outage,Open,
+CMP1194,CUST119,2025-03-01,Slow Internet Speed,Resolved,53.9
+CMP1195,CUST1344,2025-08-26,Slow Internet Speed,Resolved,13.1
+CMP1196,CUST1064,2025-03-17,Dropped Calls,Resolved,27.7
+CMP1197,CUST1312,2025-07-16,Dropped Calls,Resolved,50.8
+CMP1198,CUST1110,2026-08-02,Billing/Overcharge,Escalated,
+CMP1199,CUST1055,2026-03-31,Billing/Overcharge,Resolved,36.3
+CMP1200,CUST335,2026-04-03,Slow Internet Speed,Resolved,60.1
+CMP1201,CUST1195,2026-03-26,Dropped Calls,Resolved,58.1
+CMP1202,CUST536,2025-02-14,Dropped Calls,Resolved,5.7
+CMP1203,CUST201,2026-10-23,Slow Internet Speed,Resolved,62.1
+CMP1204,CUST1795,2026-01-22,Slow Internet Speed,Resolved,3.5
+CMP1205,CUST1091,2026-11-25,Slow Internet Speed,Resolved,1.8
+CMP1206,CUST1602,2025-11-02,Slow Internet Speed,Resolved,66.4
+CMP1207,CUST1384,2025-07-05,Slow Internet Speed,Resolved,62.1
+CMP1208,CUST863,2026-06-29,Billing/Overcharge,Resolved,41.7
+CMP1209,CUST923,2026-01-23,Billing/Overcharge,Escalated,
+CMP1210,CUST105,2025-07-17,SIM/Mpesa Issue,Resolved,41.5
+CMP1211,CUST593,2026-04-15,Billing/Overcharge,Resolved,51.2
+CMP1212,CUST586,2026-11-03,Slow Internet Speed,Open,
+CMP1213,CUST1920,2025-09-05,Slow Internet Speed,Resolved,30.4
+CMP1214,CUST614,2025-04-12,Billing/Overcharge,Escalated,
+CMP1215,CUST1881,2026-03-03,Slow Internet Speed,Resolved,8.7
+CMP1216,CUST1675,2025-07-05,Slow Internet Speed,Resolved,2.0
+CMP1217,CUST379,2025-08-16,Billing/Overcharge,Resolved,23.7
+CMP1218,CUST1189,2025-08-26,Slow Internet Speed,Open,
+CMP1219,CUST1885,2026-11-01,Dropped Calls,Resolved,57.8
+CMP1220,CUST1675,2025-05-09,SIM/Mpesa Issue,Escalated,
+CMP1221,CUST675,2025-08-27,Slow Internet Speed,Resolved,44.7
+CMP1222,CUST690,2026-03-11,SIM/Mpesa Issue,Open,
+CMP1223,CUST1439,2025-04-10,Billing/Overcharge,Resolved,60.0
+CMP1224,CUST348,2026-07-16,Slow Internet Speed,Resolved,66.3
+CMP1225,CUST1357,2026-02-03,Billing/Overcharge,Resolved,6.8
+CMP1226,CUST801,2026-08-01,Billing/Overcharge,Resolved,60.9
+CMP1227,CUST1038,2025-09-22,Slow Internet Speed,Open,
+CMP1228,CUST479,2025-09-08,Dropped Calls,Resolved,17.9
+CMP1229,CUST1243,2025-02-01,SIM/Mpesa Issue,Resolved,42.6
+CMP1230,CUST1759,2025-06-12,Network Outage,Resolved,38.0
+CMP1231,CUST1828,2026-07-13,Billing/Overcharge,Resolved,28.8
+CMP1232,CUST1228,2026-10-10,Slow Internet Speed,Resolved,22.7
+CMP1233,CUST1375,2026-09-28,SIM/Mpesa Issue,Resolved,24.8
+CMP1234,CUST384,2026-12-08,Slow Internet Speed,Open,
+CMP1235,CUST1730,2025-11-19,Dropped Calls,Resolved,24.3
+CMP1236,CUST131,2025-12-19,Slow Internet Speed,Resolved,12.5
+CMP1237,CUST1707,2025-06-25,Network Outage,Open,
+CMP1238,CUST607,2025-06-20,SIM/Mpesa Issue,Resolved,37.0
+CMP1239,CUST1592,2025-03-20,Billing/Overcharge,Open,
+CMP1240,CUST1436,2025-08-10,Slow Internet Speed,Escalated,
+CMP1241,CUST1442,2025-07-05,SIM/Mpesa Issue,Resolved,8.7
+CMP1242,CUST672,2026-08-28,Dropped Calls,Escalated,
+CMP1243,CUST060,2025-01-22,Slow Internet Speed,Resolved,37.0
+CMP1244,CUST912,2025-04-17,Slow Internet Speed,Open,
+CMP1245,CUST1774,2025-09-04,Slow Internet Speed,Resolved,65.3
+CMP1246,CUST1727,2026-06-03,SIM/Mpesa Issue,Open,
+CMP1247,CUST1128,2025-04-16,Slow Internet Speed,Resolved,25.5
+CMP1248,CUST977,2025-09-12,Slow Internet Speed,Resolved,52.5
+CMP1249,CUST1265,2025-01-12,SIM/Mpesa Issue,Escalated,
+CMP1250,CUST851,2025-11-16,Billing/Overcharge,Escalated,
+CMP1251,CUST1000,2026-05-24,Slow Internet Speed,Escalated,
+CMP1252,CUST1637,2026-04-29,Dropped Calls,Resolved,59.1
+CMP1253,CUST960,2026-01-22,Dropped Calls,Resolved,58.8
+CMP1254,CUST1308,2025-01-13,Network Outage,Resolved,17.4
+CMP1255,CUST1440,2025-04-06,Slow Internet Speed,Resolved,11.0
+CMP1256,CUST451,2026-02-18,Slow Internet Speed,Resolved,14.6
+CMP1257,CUST1825,2026-07-28,Network Outage,Resolved,43.6
+CMP1258,CUST1208,2025-06-20,Dropped Calls,Resolved,54.9
+CMP1259,CUST1748,2025-11-22,Dropped Calls,Resolved,47.4
+CMP1260,CUST1763,2025-09-25,Dropped Calls,Escalated,
+CMP1261,CUST693,2025-03-28,Network Outage,Open,
+CMP1262,CUST1187,2025-02-26,Billing/Overcharge,Resolved,13.2
+CMP1263,CUST345,2025-09-08,Network Outage,Escalated,
+CMP1264,CUST1178,2025-12-07,Slow Internet Speed,Resolved,55.8
+CMP1265,CUST1527,2025-02-27,Network Outage,Resolved,35.8
+CMP1266,CUST238,2025-05-22,Slow Internet Speed,Resolved,54.4
+CMP1267,CUST806,2026-01-25,Dropped Calls,Resolved,54.8
+CMP1268,CUST1051,2026-04-01,Slow Internet Speed,Resolved,32.6
+CMP1269,CUST1106,2026-12-06,Slow Internet Speed,Resolved,66.6
+CMP1270,CUST446,2026-10-28,Slow Internet Speed,Resolved,40.9
+CMP1271,CUST1050,2025-09-21,Network Outage,Open,
+CMP1272,CUST1016,2025-11-22,Dropped Calls,Resolved,45.9
+CMP1273,CUST318,2026-10-08,Network Outage,Resolved,45.2
+CMP1274,CUST974,2026-09-09,Network Outage,Resolved,62.3
+CMP1275,CUST135,2026-02-15,Billing/Overcharge,Resolved,45.3
+CMP1276,CUST947,2026-03-12,Dropped Calls,Open,
+CMP1277,CUST1041,2026-03-09,Slow Internet Speed,Resolved,11.3
+CMP1278,CUST1546,2025-05-29,Dropped Calls,Resolved,5.4
+CMP1279,CUST1290,2026-03-28,SIM/Mpesa Issue,Resolved,32.1
+CMP1280,CUST1483,2026-08-19,SIM/Mpesa Issue,Resolved,22.2
+CMP1281,CUST464,2026-07-29,Slow Internet Speed,Resolved,20.1
+CMP1282,CUST1521,2026-01-20,Billing/Overcharge,Resolved,4.5
+CMP1283,CUST326,2026-11-02,Slow Internet Speed,Resolved,36.8
+CMP1284,CUST1828,2026-03-28,Dropped Calls,Resolved,22.7
+CMP1285,CUST486,2025-12-31,Slow Internet Speed,Resolved,32.8
+CMP1286,CUST476,2026-01-26,Billing/Overcharge,Escalated,
+CMP1287,CUST1317,2026-05-02,Slow Internet Speed,Resolved,4.6
+CMP1288,CUST107,2025-08-04,Slow Internet Speed,Resolved,60.0
+CMP1289,CUST122,2026-09-26,SIM/Mpesa Issue,Resolved,6.0
+CMP1290,CUST1433,2026-05-15,Dropped Calls,Resolved,62.3
+CMP1291,CUST226,2026-04-21,Slow Internet Speed,Resolved,61.7
+CMP1292,CUST1049,2026-03-10,Slow Internet Speed,Resolved,44.5
+CMP1293,CUST1537,2026-01-24,Dropped Calls,Resolved,36.8
+CMP1294,CUST055,2025-10-22,SIM/Mpesa Issue,Resolved,33.6
+CMP1295,CUST1776,2025-06-10,Billing/Overcharge,Resolved,40.1
+CMP1296,CUST822,2025-06-08,Billing/Overcharge,Resolved,57.1
+CMP1297,CUST1459,2025-09-01,Network Outage,Resolved,64.6
+CMP1298,CUST1455,2025-05-11,Billing/Overcharge,Resolved,32.7
+CMP1299,CUST1059,2026-05-01,Network Outage,Resolved,58.4
+CMP1300,CUST421,2026-05-28,Dropped Calls,Resolved,47.1
+CMP1301,CUST494,2026-10-15,Slow Internet Speed,Escalated,
+CMP1302,CUST1291,2025-03-14,Dropped Calls,Resolved,23.5
+CMP1303,CUST482,2025-05-13,Billing/Overcharge,Resolved,34.5
+CMP1304,CUST350,2025-01-07,Billing/Overcharge,Resolved,11.3
+CMP1305,CUST385,2025-08-29,Dropped Calls,Resolved,4.9
+CMP1306,CUST1975,2026-07-13,Network Outage,Resolved,7.9
+CMP1307,CUST1338,2026-06-03,Slow Internet Speed,Open,
+CMP1308,CUST1373,2026-03-26,Billing/Overcharge,Resolved,64.8
+CMP1309,CUST697,2026-07-25,Slow Internet Speed,Escalated,
+CMP1310,CUST925,2026-09-18,Billing/Overcharge,Open,
+CMP1311,CUST1673,2026-02-18,Dropped Calls,Open,
+CMP1312,CUST243,2025-09-06,Slow Internet Speed,Resolved,25.1
+CMP1313,CUST851,2026-11-11,Billing/Overcharge,Resolved,51.6
+CMP1314,CUST150,2025-06-02,Slow Internet Speed,Resolved,36.6
+CMP1315,CUST528,2025-07-28,Billing/Overcharge,Resolved,12.8
+CMP1316,CUST380,2026-02-25,Dropped Calls,Resolved,18.2
+CMP1317,CUST1366,2026-01-24,Dropped Calls,Resolved,31.8
+CMP1318,CUST1916,2025-01-05,Slow Internet Speed,Resolved,31.9
+CMP1319,CUST1332,2026-11-10,Billing/Overcharge,Resolved,37.9
+CMP1320,CUST1380,2025-03-28,Billing/Overcharge,Resolved,11.9
+CMP1321,CUST1899,2025-11-11,Dropped Calls,Resolved,27.2
+CMP1322,CUST045,2026-07-06,Slow Internet Speed,Resolved,20.7
+CMP1323,CUST706,2026-10-19,SIM/Mpesa Issue,Resolved,29.7
+CMP1324,CUST660,2025-03-22,Slow Internet Speed,Resolved,24.7
+CMP1325,CUST1477,2026-07-20,Slow Internet Speed,Resolved,43.2
+CMP1326,CUST476,2026-03-23,Slow Internet Speed,Resolved,56.9
+CMP1327,CUST276,2026-03-05,Billing/Overcharge,Resolved,46.8
+CMP1328,CUST091,2025-07-16,Slow Internet Speed,Resolved,5.2
+CMP1329,CUST1808,2026-10-29,Slow Internet Speed,Open,
+CMP1330,CUST871,2026-05-20,Network Outage,Resolved,7.3
+CMP1331,CUST1830,2025-11-18,Slow Internet Speed,Resolved,49.0
+CMP1332,CUST1749,2025-07-08,SIM/Mpesa Issue,Resolved,20.8
+CMP1333,CUST676,2026-09-10,Billing/Overcharge,Escalated,
+CMP1334,CUST607,2025-10-26,SIM/Mpesa Issue,Resolved,52.2
+CMP1335,CUST1507,2026-10-07,Dropped Calls,Open,
+CMP1336,CUST169,2025-05-19,Slow Internet Speed,Open,
+CMP1337,CUST988,2026-01-16,Network Outage,Resolved,47.4
+CMP1338,CUST1001,2026-03-26,Billing/Overcharge,Resolved,65.3
+CMP1339,CUST1898,2025-08-29,Billing/Overcharge,Resolved,62.9
+CMP1340,CUST331,2025-08-11,Billing/Overcharge,Resolved,24.3
+CMP1341,CUST545,2025-09-14,Slow Internet Speed,Resolved,42.2
+CMP1342,CUST429,2026-04-09,SIM/Mpesa Issue,Open,
+CMP1343,CUST1853,2025-10-16,Billing/Overcharge,Open,
+CMP1344,CUST382,2026-10-20,Dropped Calls,Resolved,10.6
+CMP1345,CUST1267,2026-10-25,SIM/Mpesa Issue,Resolved,25.5
+CMP1346,CUST391,2025-04-30,Billing/Overcharge,Resolved,69.7
+CMP1347,CUST826,2026-07-24,Dropped Calls,Resolved,50.4
+CMP1348,CUST004,2025-04-07,Network Outage,Resolved,28.5
+CMP1349,CUST1721,2026-10-13,Slow Internet Speed,Resolved,43.0
+CMP1350,CUST320,2026-07-07,Slow Internet Speed,Resolved,67.6
+CMP1351,CUST909,2025-06-11,Slow Internet Speed,Open,
+CMP1352,CUST1845,2026-03-28,Slow Internet Speed,Resolved,22.6
+CMP1353,CUST1813,2025-02-24,Slow Internet Speed,Resolved,27.4
+CMP1354,CUST1256,2026-07-26,Dropped Calls,Resolved,57.1
+CMP1355,CUST969,2025-01-15,Billing/Overcharge,Resolved,58.6
+CMP1356,CUST566,2025-01-19,Slow Internet Speed,Open,
+CMP1357,CUST691,2026-06-24,Network Outage,Resolved,48.4
+CMP1358,CUST1395,2025-11-27,Billing/Overcharge,Resolved,59.8
+CMP1359,CUST695,2025-03-12,Slow Internet Speed,Escalated,
+CMP1360,CUST1063,2025-12-04,Slow Internet Speed,Resolved,53.3
+CMP1361,CUST281,2025-01-10,Billing/Overcharge,Resolved,49.5
+CMP1362,CUST1852,2025-10-11,Dropped Calls,Open,
+CMP1363,CUST1826,2026-10-14,Slow Internet Speed,Resolved,38.1
+CMP1364,CUST686,2025-10-28,Network Outage,Resolved,46.7
+CMP1365,CUST1227,2025-05-24,Slow Internet Speed,Resolved,30.8
+CMP1366,CUST151,2026-11-06,Network Outage,Resolved,26.4
+CMP1367,CUST1789,2026-10-20,Slow Internet Speed,Resolved,26.4
+CMP1368,CUST541,2026-06-07,Billing/Overcharge,Resolved,13.4
+CMP1369,CUST740,2026-02-24,Billing/Overcharge,Resolved,15.8
+CMP1370,CUST921,2026-07-08,Network Outage,Resolved,68.3
+CMP1371,CUST756,2025-11-19,Slow Internet Speed,Resolved,35.3
+CMP1372,CUST1305,2025-05-16,Slow Internet Speed,Resolved,16.7
+CMP1373,CUST1648,2025-11-18,SIM/Mpesa Issue,Resolved,10.3
+CMP1374,CUST909,2025-03-06,Slow Internet Speed,Resolved,6.0
+CMP1375,CUST1990,2025-01-15,Dropped Calls,Resolved,60.9
+CMP1376,CUST903,2025-11-26,Billing/Overcharge,Resolved,7.7
+CMP1377,CUST788,2026-08-16,Slow Internet Speed,Resolved,55.6
+CMP1378,CUST1926,2026-10-05,Slow Internet Speed,Resolved,60.2
+CMP1379,CUST135,2026-11-27,Slow Internet Speed,Resolved,63.7
+CMP1380,CUST1091,2026-09-12,Dropped Calls,Resolved,3.2
+CMP1381,CUST1121,2026-08-27,Network Outage,Open,
+CMP1382,CUST1105,2025-12-03,SIM/Mpesa Issue,Resolved,24.6
+CMP1383,CUST611,2025-12-20,Slow Internet Speed,Open,
+CMP1384,CUST615,2026-09-08,Billing/Overcharge,Resolved,55.3
+CMP1385,CUST189,2025-03-05,Billing/Overcharge,Resolved,9.9
+CMP1386,CUST554,2025-03-09,Slow Internet Speed,Resolved,27.4
+CMP1387,CUST645,2026-06-15,Billing/Overcharge,Resolved,12.1
+CMP1388,CUST819,2025-01-15,Billing/Overcharge,Resolved,59.9
+CMP1389,CUST547,2026-08-24,SIM/Mpesa Issue,Open,
+CMP1390,CUST825,2025-08-24,Slow Internet Speed,Resolved,55.6
+CMP1391,CUST252,2026-08-15,Billing/Overcharge,Resolved,58.3
+CMP1392,CUST1525,2025-10-13,Slow Internet Speed,Resolved,12.3
+CMP1393,CUST442,2026-07-13,Billing/Overcharge,Open,
+CMP1394,CUST1851,2025-03-28,Network Outage,Resolved,31.8
+CMP1395,CUST200,2025-11-30,Billing/Overcharge,Resolved,29.9
+CMP1396,CUST1073,2026-11-21,Billing/Overcharge,Open,
+CMP1397,CUST1894,2025-11-29,Slow Internet Speed,Escalated,
+CMP1398,CUST1830,2025-02-12,Slow Internet Speed,Open,
+CMP1399,CUST1045,2026-07-25,Billing/Overcharge,Resolved,48.9
+CMP1400,CUST932,2026-05-13,Slow Internet Speed,Escalated,
+CMP1401,CUST1635,2026-03-28,Slow Internet Speed,Resolved,17.5
+CMP1402,CUST532,2025-06-07,Slow Internet Speed,Resolved,32.3
+CMP1403,CUST1998,2026-12-01,Network Outage,Resolved,20.9
+CMP1404,CUST173,2025-01-28,Billing/Overcharge,Resolved,54.0
+CMP1405,CUST742,2025-05-29,Billing/Overcharge,Resolved,32.6
+CMP1406,CUST1147,2025-11-04,Dropped Calls,Open,
+CMP1407,CUST1268,2026-06-22,Slow Internet Speed,Resolved,38.7
+CMP1408,CUST430,2025-11-03,Dropped Calls,Resolved,22.6
+CMP1409,CUST1038,2025-09-01,SIM/Mpesa Issue,Resolved,58.3
+CMP1410,CUST915,2025-03-01,Network Outage,Resolved,34.0
+CMP1411,CUST1350,2025-06-18,Slow Internet Speed,Resolved,60.2
+CMP1412,CUST1402,2025-10-01,Slow Internet Speed,Resolved,26.8
+CMP1413,CUST1663,2025-10-13,Slow Internet Speed,Open,
+CMP1414,CUST691,2026-01-28,Billing/Overcharge,Resolved,68.2
+CMP1415,CUST1390,2026-03-07,Slow Internet Speed,Resolved,70.9
+CMP1416,CUST478,2026-03-23,Slow Internet Speed,Resolved,33.5
+CMP1417,CUST1795,2025-07-11,Slow Internet Speed,Escalated,
+CMP1418,CUST1795,2025-02-27,Billing/Overcharge,Resolved,20.6
+CMP1419,CUST1459,2026-08-28,Billing/Overcharge,Open,
+CMP1420,CUST1718,2025-09-02,Slow Internet Speed,Escalated,
+CMP1421,CUST1570,2026-11-08,Billing/Overcharge,Resolved,27.8
+CMP1422,CUST698,2026-11-26,Slow Internet Speed,Resolved,38.2
+CMP1423,CUST235,2025-02-03,SIM/Mpesa Issue,Resolved,69.6
+CMP1424,CUST003,2026-05-04,Dropped Calls,Resolved,58.9
+CMP1425,CUST1245,2025-12-21,Billing/Overcharge,Resolved,57.8
+CMP1426,CUST021,2025-07-12,Slow Internet Speed,Resolved,10.4
+CMP1427,CUST1621,2025-08-12,Slow Internet Speed,Resolved,18.4
+CMP1428,CUST515,2026-08-16,Dropped Calls,Resolved,46.3
+CMP1429,CUST165,2025-12-12,Slow Internet Speed,Resolved,63.0
+CMP1430,CUST017,2025-06-10,Dropped Calls,Open,
+CMP1431,CUST918,2025-02-06,Slow Internet Speed,Resolved,40.1
+CMP1432,CUST1290,2025-09-06,Slow Internet Speed,Resolved,7.8
+CMP1433,CUST812,2025-10-11,SIM/Mpesa Issue,Resolved,61.0
+CMP1434,CUST563,2026-06-29,SIM/Mpesa Issue,Resolved,61.4
+CMP1435,CUST648,2025-04-01,Billing/Overcharge,Resolved,20.9
+CMP1436,CUST682,2026-04-25,SIM/Mpesa Issue,Resolved,55.1
+CMP1437,CUST114,2025-09-25,SIM/Mpesa Issue,Resolved,20.0
+CMP1438,CUST1996,2026-07-06,Billing/Overcharge,Resolved,65.2
+CMP1439,CUST1740,2026-01-24,Slow Internet Speed,Escalated,
+CMP1440,CUST526,2026-04-23,Dropped Calls,Resolved,11.0
+CMP1441,CUST657,2025-02-08,Billing/Overcharge,Resolved,31.8
+CMP1442,CUST761,2025-11-16,Dropped Calls,Resolved,68.2
+CMP1443,CUST529,2026-08-21,Slow Internet Speed,Resolved,16.4
+CMP1444,CUST350,2026-11-01,SIM/Mpesa Issue,Resolved,32.8
+CMP1445,CUST1196,2025-08-11,Dropped Calls,Resolved,25.5
+CMP1446,CUST1293,2026-01-25,Slow Internet Speed,Resolved,2.4
+CMP1447,CUST518,2026-10-15,Dropped Calls,Escalated,
+CMP1448,CUST723,2026-07-28,Network Outage,Resolved,4.3
+CMP1449,CUST538,2025-09-22,Billing/Overcharge,Resolved,36.4
+CMP1450,CUST1401,2026-10-08,Billing/Overcharge,Resolved,17.4
+CMP1451,CUST1741,2026-11-02,Slow Internet Speed,Resolved,71.6
+CMP1452,CUST1269,2025-08-31,Network Outage,Resolved,27.3
+CMP1453,CUST670,2026-07-17,Billing/Overcharge,Open,
+CMP1454,CUST1660,2026-08-21,Network Outage,Resolved,2.5
+CMP1455,CUST1254,2026-04-24,Network Outage,Resolved,67.1
+CMP1456,CUST818,2026-04-18,Billing/Overcharge,Resolved,60.5
+CMP1457,CUST791,2026-07-01,Slow Internet Speed,Resolved,47.0
+CMP1458,CUST1733,2025-01-21,Slow Internet Speed,Resolved,57.1
+CMP1459,CUST880,2025-02-18,Dropped Calls,Resolved,10.3
+CMP1460,CUST523,2026-04-25,Network Outage,Resolved,21.0
+CMP1461,CUST1790,2025-07-03,Network Outage,Resolved,59.8
+CMP1462,CUST273,2025-12-31,Billing/Overcharge,Resolved,50.3
+CMP1463,CUST1897,2025-03-27,Slow Internet Speed,Resolved,10.4
+CMP1464,CUST1812,2025-06-07,Slow Internet Speed,Resolved,50.9
+CMP1465,CUST1566,2026-05-12,Slow Internet Speed,Resolved,32.6
+CMP1466,CUST461,2025-04-16,Slow Internet Speed,Resolved,0.9
+CMP1467,CUST083,2025-07-28,Billing/Overcharge,Resolved,6.2
+CMP1468,CUST1311,2025-05-08,Slow Internet Speed,Resolved,18.8
+CMP1469,CUST199,2025-01-16,Slow Internet Speed,Resolved,60.2
+CMP1470,CUST1261,2025-12-17,Slow Internet Speed,Resolved,39.7
+CMP1471,CUST068,2026-03-15,Dropped Calls,Resolved,52.5
+CMP1472,CUST072,2026-07-27,Billing/Overcharge,Resolved,38.2
+CMP1473,CUST1548,2025-10-02,Dropped Calls,Open,
+CMP1474,CUST1424,2025-03-08,Billing/Overcharge,Resolved,8.4
+CMP1475,CUST316,2026-01-31,Network Outage,Resolved,21.1
+CMP1476,CUST649,2026-11-17,Billing/Overcharge,Resolved,22.0
+CMP1477,CUST946,2026-10-21,Network Outage,Resolved,3.9
+CMP1478,CUST777,2025-01-27,Network Outage,Resolved,30.5
+CMP1479,CUST1276,2025-10-06,Dropped Calls,Open,
+CMP1480,CUST1878,2026-09-03,Billing/Overcharge,Open,
+CMP1481,CUST1884,2025-11-21,Dropped Calls,Resolved,57.3
+CMP1482,CUST1716,2026-05-03,Slow Internet Speed,Escalated,
+CMP1483,CUST1869,2025-09-14,Slow Internet Speed,Resolved,33.2
+CMP1484,CUST174,2026-03-31,Billing/Overcharge,Open,
+CMP1485,CUST1345,2026-06-13,Slow Internet Speed,Resolved,8.4
+CMP1486,CUST803,2026-04-25,Network Outage,Open,
+CMP1487,CUST1386,2025-02-11,Slow Internet Speed,Resolved,65.2
+CMP1488,CUST1560,2026-05-03,Slow Internet Speed,Escalated,
+CMP1489,CUST1883,2025-09-13,SIM/Mpesa Issue,Resolved,43.2
+CMP1490,CUST1051,2025-04-15,Slow Internet Speed,Resolved,1.7
+CMP1491,CUST549,2026-07-20,Dropped Calls,Resolved,37.3
+CMP1492,CUST411,2025-07-03,Slow Internet Speed,Resolved,17.8
+CMP1493,CUST320,2026-10-21,Slow Internet Speed,Resolved,10.8
+CMP1494,CUST162,2026-11-28,Slow Internet Speed,Open,
+CMP1495,CUST968,2026-10-12,Billing/Overcharge,Resolved,31.2
+CMP1496,CUST1250,2026-11-23,Slow Internet Speed,Resolved,44.5
+CMP1497,CUST1557,2025-10-14,Dropped Calls,Resolved,17.7
+CMP1498,CUST1984,2025-03-12,Dropped Calls,Resolved,30.3
+CMP1499,CUST931,2025-08-30,Billing/Overcharge,Resolved,48.0
+CMP1500,CUST017,2025-07-17,Billing/Overcharge,Resolved,6.6
+CMP1501,CUST1529,2026-07-15,Slow Internet Speed,Resolved,70.2
+CMP1502,CUST599,2026-02-27,Dropped Calls,Escalated,
+CMP1503,CUST968,2025-04-19,Slow Internet Speed,Open,
+CMP1504,CUST1360,2026-03-12,Slow Internet Speed,Resolved,5.3
+CMP1505,CUST1951,2026-12-01,Dropped Calls,Resolved,38.1
+CMP1506,CUST428,2025-10-25,Slow Internet Speed,Resolved,36.8
+CMP1507,CUST012,2026-06-11,Dropped Calls,Resolved,71.2
+CMP1508,CUST1246,2026-09-20,Dropped Calls,Resolved,40.1
+CMP1509,CUST1560,2026-10-05,Slow Internet Speed,Resolved,28.4
+CMP1510,CUST883,2025-10-10,Slow Internet Speed,Resolved,34.1
+CMP1511,CUST1386,2026-11-12,Billing/Overcharge,Resolved,46.0
+CMP1512,CUST780,2026-04-22,SIM/Mpesa Issue,Resolved,70.6
+CMP1513,CUST1900,2025-10-06,Slow Internet Speed,Resolved,18.6
+CMP1514,CUST022,2026-05-03,Network Outage,Escalated,
+CMP1515,CUST209,2026-05-15,Network Outage,Resolved,1.7
+CMP1516,CUST1476,2025-02-05,Slow Internet Speed,Open,
+CMP1517,CUST481,2025-02-04,SIM/Mpesa Issue,Resolved,56.9
+CMP1518,CUST601,2025-10-22,Slow Internet Speed,Resolved,25.2
+CMP1519,CUST568,2026-11-17,Slow Internet Speed,Resolved,52.9
+CMP1520,CUST399,2026-05-21,Billing/Overcharge,Resolved,45.4
+CMP1521,CUST361,2026-10-26,Slow Internet Speed,Resolved,55.7
+CMP1522,CUST1363,2026-10-18,Network Outage,Resolved,53.1
+CMP1523,CUST848,2025-04-09,Slow Internet Speed,Resolved,24.3
+CMP1524,CUST670,2025-03-07,SIM/Mpesa Issue,Resolved,3.7
+CMP1525,CUST329,2025-10-16,SIM/Mpesa Issue,Resolved,39.5
+CMP1526,CUST1750,2025-05-28,Dropped Calls,Resolved,58.7
+CMP1527,CUST417,2025-10-25,Dropped Calls,Resolved,13.0
+CMP1528,CUST483,2025-03-11,Billing/Overcharge,Open,
+CMP1529,CUST048,2026-05-16,Dropped Calls,Resolved,56.2
+CMP1530,CUST456,2025-07-14,Network Outage,Resolved,33.7
+CMP1531,CUST108,2025-12-12,Dropped Calls,Resolved,50.2
+CMP1532,CUST889,2025-08-12,Network Outage,Resolved,45.7
+CMP1533,CUST935,2025-08-10,Slow Internet Speed,Open,
+CMP1534,CUST1016,2025-07-03,Network Outage,Open,
+CMP1535,CUST614,2025-07-16,Slow Internet Speed,Open,
+CMP1536,CUST425,2026-05-03,Slow Internet Speed,Open,
+CMP1537,CUST814,2025-03-29,Billing/Overcharge,Resolved,58.5
+CMP1538,CUST1552,2025-06-03,Billing/Overcharge,Resolved,5.0
+CMP1539,CUST953,2026-06-11,Slow Internet Speed,Resolved,56.0
+CMP1540,CUST1331,2026-05-26,Slow Internet Speed,Resolved,33.2
+CMP1541,CUST742,2026-11-01,Billing/Overcharge,Resolved,21.5
+CMP1542,CUST135,2025-01-20,Dropped Calls,Open,
+CMP1543,CUST1871,2026-06-03,Network Outage,Escalated,
+CMP1544,CUST687,2026-07-03,Billing/Overcharge,Open,
+CMP1545,CUST377,2025-07-13,Slow Internet Speed,Resolved,3.6
+CMP1546,CUST1445,2026-11-29,Slow Internet Speed,Resolved,14.8
+CMP1547,CUST1753,2025-08-11,Slow Internet Speed,Resolved,3.5
+CMP1548,CUST1199,2025-01-05,Network Outage,Resolved,67.2
+CMP1549,CUST713,2026-01-28,Slow Internet Speed,Resolved,37.3
+CMP1550,CUST924,2026-03-01,Slow Internet Speed,Resolved,71.2
+CMP1551,CUST716,2025-08-18,Billing/Overcharge,Resolved,39.3
+CMP1552,CUST1964,2026-09-15,Slow Internet Speed,Resolved,18.6
+CMP1553,CUST1962,2025-06-28,Slow Internet Speed,Resolved,54.4
+CMP1554,CUST382,2025-01-24,Billing/Overcharge,Resolved,14.2
+CMP1555,CUST1071,2026-11-30,Network Outage,Resolved,26.0
+CMP1556,CUST720,2025-06-15,Network Outage,Escalated,
+CMP1557,CUST852,2025-12-23,Dropped Calls,Resolved,56.3
+CMP1558,CUST1580,2026-10-08,Slow Internet Speed,Resolved,62.4
+CMP1559,CUST1500,2026-02-10,Billing/Overcharge,Open,
+CMP1560,CUST1156,2025-08-30,Slow Internet Speed,Resolved,24.2
+CMP1561,CUST1388,2026-11-28,Slow Internet Speed,Open,
+CMP1562,CUST636,2026-07-25,Dropped Calls,Resolved,9.4
+CMP1563,CUST1746,2026-02-12,Slow Internet Speed,Resolved,26.8
+CMP1564,CUST145,2026-08-26,SIM/Mpesa Issue,Open,
+CMP1565,CUST1378,2025-10-17,Network Outage,Resolved,64.1
+CMP1566,CUST010,2025-08-04,Network Outage,Resolved,53.6
+CMP1567,CUST414,2025-06-04,Dropped Calls,Resolved,64.5
+CMP1568,CUST992,2026-01-23,Slow Internet Speed,Resolved,28.1
+CMP1569,CUST605,2025-02-22,Slow Internet Speed,Resolved,70.1
+CMP1570,CUST973,2026-04-16,Slow Internet Speed,Resolved,36.0
+CMP1571,CUST179,2025-09-11,Billing/Overcharge,Open,
+CMP1572,CUST713,2026-04-25,Slow Internet Speed,Resolved,36.1
+CMP1573,CUST116,2026-11-07,Dropped Calls,Resolved,66.6
+CMP1574,CUST1606,2026-09-07,Network Outage,Open,
+CMP1575,CUST1684,2026-10-02,Network Outage,Resolved,37.6
+CMP1576,CUST279,2025-04-25,SIM/Mpesa Issue,Open,
+CMP1577,CUST315,2025-05-13,Network Outage,Resolved,57.8
+CMP1578,CUST068,2026-11-27,Network Outage,Resolved,52.5
+CMP1579,CUST139,2026-07-15,Slow Internet Speed,Resolved,6.1
+CMP1580,CUST737,2026-05-04,Dropped Calls,Escalated,
+CMP1581,CUST1364,2025-06-15,Billing/Overcharge,Resolved,43.6
+CMP1582,CUST1752,2025-10-07,Dropped Calls,Resolved,59.3
+CMP1583,CUST624,2026-02-18,Slow Internet Speed,Resolved,39.5
+CMP1584,CUST1218,2025-03-16,Billing/Overcharge,Resolved,23.5
+CMP1585,CUST1867,2025-07-02,Slow Internet Speed,Resolved,6.2
+CMP1586,CUST1512,2025-12-16,SIM/Mpesa Issue,Resolved,47.8
+CMP1587,CUST1044,2025-11-20,Slow Internet Speed,Resolved,22.4
+CMP1588,CUST801,2026-05-07,SIM/Mpesa Issue,Resolved,43.6
+CMP1589,CUST1794,2025-06-11,Slow Internet Speed,Resolved,31.0
+CMP1590,CUST1191,2026-07-09,Slow Internet Speed,Resolved,49.8
+CMP1591,CUST1491,2026-07-29,Network Outage,Resolved,25.6
+CMP1592,CUST013,2026-03-06,Dropped Calls,Resolved,3.5
+CMP1593,CUST781,2025-05-09,Slow Internet Speed,Resolved,62.7
+CMP1594,CUST512,2025-02-15,Slow Internet Speed,Resolved,25.7
+CMP1595,CUST261,2026-08-13,Slow Internet Speed,Resolved,71.9
+CMP1596,CUST674,2025-03-12,Dropped Calls,Resolved,20.1
+CMP1597,CUST1190,2026-01-03,Slow Internet Speed,Resolved,70.6
+CMP1598,CUST240,2025-12-26,Billing/Overcharge,Resolved,68.3
+CMP1599,CUST1332,2026-09-04,SIM/Mpesa Issue,Resolved,5.9
+CMP1600,CUST1340,2026-07-09,Dropped Calls,Resolved,46.1
+CMP1601,CUST1116,2026-08-06,Billing/Overcharge,Open,
+CMP1602,CUST1225,2025-07-05,Dropped Calls,Resolved,26.5
+CMP1603,CUST1411,2026-03-09,Dropped Calls,Resolved,57.8
+CMP1604,CUST151,2026-04-29,Dropped Calls,Resolved,49.1
+CMP1605,CUST1961,2025-06-24,Network Outage,Resolved,68.6
+CMP1606,CUST1530,2026-04-16,SIM/Mpesa Issue,Resolved,10.7
+CMP1607,CUST561,2025-11-20,SIM/Mpesa Issue,Resolved,43.9
+CMP1608,CUST971,2026-07-24,Slow Internet Speed,Resolved,56.4
+CMP1609,CUST311,2025-09-30,Dropped Calls,Resolved,3.0
+CMP1610,CUST092,2026-04-16,Network Outage,Resolved,5.3
+CMP1611,CUST1906,2026-06-15,Slow Internet Speed,Resolved,56.2
+CMP1612,CUST1519,2025-09-02,SIM/Mpesa Issue,Resolved,26.7
+CMP1613,CUST079,2025-02-09,Slow Internet Speed,Escalated,
+CMP1614,CUST1378,2026-09-27,Dropped Calls,Open,
+CMP1615,CUST085,2026-02-16,Billing/Overcharge,Resolved,27.9
+CMP1616,CUST186,2026-07-02,Slow Internet Speed,Resolved,41.1
+CMP1617,CUST424,2025-06-24,Billing/Overcharge,Resolved,43.8
+CMP1618,CUST1353,2025-12-20,Slow Internet Speed,Resolved,49.1
+CMP1619,CUST1170,2026-02-11,Slow Internet Speed,Resolved,68.3
+CMP1620,CUST1231,2026-02-08,Dropped Calls,Resolved,27.1
+CMP1621,CUST1336,2025-04-10,Slow Internet Speed,Resolved,55.1
+CMP1622,CUST872,2026-09-12,Billing/Overcharge,Resolved,41.5
+CMP1623,CUST1258,2025-09-28,SIM/Mpesa Issue,Resolved,38.4
+CMP1624,CUST1187,2025-09-25,Slow Internet Speed,Resolved,29.0
+CMP1625,CUST1388,2025-04-03,Slow Internet Speed,Resolved,46.9
+CMP1626,CUST1418,2026-01-07,Slow Internet Speed,Open,
+CMP1627,CUST1914,2025-06-13,Slow Internet Speed,Escalated,
+CMP1628,CUST1777,2025-07-03,Network Outage,Open,
+CMP1629,CUST263,2025-05-17,SIM/Mpesa Issue,Resolved,18.3
+CMP1630,CUST855,2026-09-08,Slow Internet Speed,Escalated,
+CMP1631,CUST1960,2026-06-12,Network Outage,Resolved,8.6
+CMP1632,CUST568,2026-02-17,SIM/Mpesa Issue,Resolved,53.1
+CMP1633,CUST993,2025-11-21,Dropped Calls,Resolved,36.2
+CMP1634,CUST333,2025-11-05,Billing/Overcharge,Resolved,28.2
+CMP1635,CUST1921,2025-08-14,Billing/Overcharge,Resolved,40.7
+CMP1636,CUST634,2026-08-03,Slow Internet Speed,Resolved,19.2
+CMP1637,CUST1937,2026-01-08,Billing/Overcharge,Open,
+CMP1638,CUST1302,2026-02-16,Dropped Calls,Resolved,19.1
+CMP1639,CUST1407,2025-11-21,Dropped Calls,Resolved,32.4
+CMP1640,CUST630,2026-09-15,Slow Internet Speed,Resolved,71.7
+CMP1641,CUST279,2025-07-10,Billing/Overcharge,Resolved,20.9
+CMP1642,CUST1324,2025-08-16,SIM/Mpesa Issue,Resolved,66.0
+CMP1643,CUST219,2026-02-05,SIM/Mpesa Issue,Resolved,35.6
+CMP1644,CUST1987,2025-04-20,Slow Internet Speed,Resolved,9.3
+CMP1645,CUST1663,2026-03-26,Billing/Overcharge,Resolved,61.5
+CMP1646,CUST1261,2025-12-03,Dropped Calls,Resolved,32.8
+CMP1647,CUST1045,2025-11-27,Slow Internet Speed,Resolved,64.8
+CMP1648,CUST381,2025-03-15,Slow Internet Speed,Open,
+CMP1649,CUST083,2026-04-20,Dropped Calls,Resolved,32.3
+CMP1650,CUST567,2025-12-12,Dropped Calls,Resolved,6.8
+CMP1651,CUST1503,2026-02-09,Slow Internet Speed,Resolved,49.3
+CMP1652,CUST1276,2025-07-22,Billing/Overcharge,Resolved,61.0
+CMP1653,CUST050,2025-02-23,Slow Internet Speed,Resolved,23.4
+CMP1654,CUST1042,2025-06-15,Slow Internet Speed,Resolved,25.3
+CMP1655,CUST1273,2025-01-04,Slow Internet Speed,Resolved,5.1
+CMP1656,CUST1891,2026-01-22,Network Outage,Resolved,39.3
+CMP1657,CUST614,2025-12-11,Billing/Overcharge,Resolved,64.2
+CMP1658,CUST503,2025-05-11,Slow Internet Speed,Resolved,61.4
+CMP1659,CUST1307,2026-06-13,Slow Internet Speed,Resolved,51.4
+CMP1660,CUST629,2025-02-16,Slow Internet Speed,Resolved,66.8
+CMP1661,CUST1699,2026-05-31,Billing/Overcharge,Resolved,46.1
+CMP1662,CUST673,2025-11-22,Billing/Overcharge,Resolved,57.2
+CMP1663,CUST1492,2026-02-17,Billing/Overcharge,Resolved,36.9
+CMP1664,CUST1049,2025-02-05,Dropped Calls,Resolved,9.2
+CMP1665,CUST439,2026-05-27,Dropped Calls,Open,
+CMP1666,CUST1620,2025-07-25,Dropped Calls,Resolved,14.9
+CMP1667,CUST1408,2026-09-20,SIM/Mpesa Issue,Open,
+CMP1668,CUST1741,2025-02-18,SIM/Mpesa Issue,Resolved,10.4
+CMP1669,CUST855,2026-06-28,Slow Internet Speed,Open,
+CMP1670,CUST476,2026-01-04,Slow Internet Speed,Resolved,57.0
+CMP1671,CUST1596,2026-11-18,Billing/Overcharge,Open,
+CMP1672,CUST788,2026-06-01,Dropped Calls,Resolved,2.4
+CMP1673,CUST511,2025-04-25,SIM/Mpesa Issue,Resolved,40.1
+CMP1674,CUST149,2026-03-25,Billing/Overcharge,Resolved,26.9
+CMP1675,CUST806,2026-02-10,Slow Internet Speed,Open,
+CMP1676,CUST312,2025-08-31,Billing/Overcharge,Resolved,58.0
+CMP1677,CUST1915,2026-12-01,Slow Internet Speed,Resolved,39.9
+CMP1678,CUST195,2026-06-20,Slow Internet Speed,Resolved,44.3
+CMP1679,CUST342,2026-03-18,Billing/Overcharge,Resolved,6.7
+CMP1680,CUST1974,2025-10-28,Slow Internet Speed,Open,
+CMP1681,CUST1186,2026-01-11,Slow Internet Speed,Resolved,22.6
+CMP1682,CUST1802,2025-03-02,Dropped Calls,Resolved,72.0
+CMP1683,CUST306,2025-03-08,Slow Internet Speed,Open,
+CMP1684,CUST1681,2025-01-22,Dropped Calls,Resolved,51.9
+CMP1685,CUST1107,2025-09-24,Dropped Calls,Resolved,38.1
+CMP1686,CUST1724,2025-10-18,Network Outage,Resolved,55.5
+CMP1687,CUST1093,2026-03-20,Slow Internet Speed,Open,
+CMP1688,CUST1733,2025-11-28,Slow Internet Speed,Resolved,59.4
+CMP1689,CUST1698,2026-05-13,Slow Internet Speed,Resolved,5.8
+CMP1690,CUST1839,2025-11-16,Billing/Overcharge,Resolved,70.0
+CMP1691,CUST929,2025-05-17,Slow Internet Speed,Resolved,46.4
+CMP1692,CUST783,2026-08-15,Network Outage,Open,
+CMP1693,CUST751,2025-12-03,Billing/Overcharge,Resolved,32.7
+CMP1694,CUST1594,2026-04-29,Slow Internet Speed,Resolved,49.1
+CMP1695,CUST386,2025-08-21,Dropped Calls,Open,
+CMP1696,CUST824,2025-06-09,SIM/Mpesa Issue,Resolved,25.1
+CMP1697,CUST676,2026-02-27,Slow Internet Speed,Resolved,63.3
+CMP1698,CUST1366,2025-09-24,Slow Internet Speed,Resolved,56.3
+CMP1699,CUST902,2025-09-26,Slow Internet Speed,Resolved,46.2
+CMP1700,CUST1947,2026-05-20,Slow Internet Speed,Resolved,13.5
+CMP1701,CUST746,2026-12-04,Dropped Calls,Resolved,69.6
+CMP1702,CUST1382,2025-10-19,Network Outage,Resolved,31.4
+CMP1703,CUST1565,2025-11-12,Network Outage,Resolved,65.6
+CMP1704,CUST507,2026-06-05,Network Outage,Resolved,4.5
+CMP1705,CUST1104,2025-10-27,SIM/Mpesa Issue,Escalated,
+CMP1706,CUST384,2025-08-20,Dropped Calls,Resolved,9.4
+CMP1707,CUST1273,2025-06-01,Slow Internet Speed,Resolved,11.4
+CMP1708,CUST1123,2026-07-01,Dropped Calls,Resolved,12.3
+CMP1709,CUST063,2026-11-08,Dropped Calls,Resolved,23.6
+CMP1710,CUST1065,2026-03-06,Slow Internet Speed,Resolved,51.2
+CMP1711,CUST1706,2026-11-13,SIM/Mpesa Issue,Resolved,25.2
+CMP1712,CUST582,2025-01-30,Billing/Overcharge,Resolved,67.8
+CMP1713,CUST831,2026-08-21,Billing/Overcharge,Resolved,64.5
+CMP1714,CUST1378,2026-09-16,Billing/Overcharge,Resolved,61.0
+CMP1715,CUST875,2025-07-29,Dropped Calls,Open,
+CMP1716,CUST1513,2025-05-31,Billing/Overcharge,Open,
+CMP1717,CUST1086,2025-03-29,Dropped Calls,Resolved,18.4
+CMP1718,CUST290,2026-01-31,Slow Internet Speed,Resolved,45.9
+CMP1719,CUST1907,2026-08-18,Slow Internet Speed,Resolved,39.9
+CMP1720,CUST665,2025-09-06,Slow Internet Speed,Resolved,9.4
+CMP1721,CUST092,2025-03-21,Slow Internet Speed,Escalated,
+CMP1722,CUST1446,2025-08-26,Slow Internet Speed,Open,
+CMP1723,CUST174,2026-09-24,Dropped Calls,Resolved,22.2
+CMP1724,CUST1002,2025-03-12,Slow Internet Speed,Resolved,38.6
+CMP1725,CUST1933,2026-10-26,Slow Internet Speed,Resolved,36.4
+CMP1726,CUST653,2026-08-30,Slow Internet Speed,Open,
+CMP1727,CUST423,2026-10-09,Dropped Calls,Resolved,12.6
+CMP1728,CUST1722,2025-08-31,Slow Internet Speed,Resolved,67.8
+CMP1729,CUST1635,2026-09-27,SIM/Mpesa Issue,Resolved,11.5
+CMP1730,CUST1603,2026-04-22,Slow Internet Speed,Resolved,47.6
+CMP1731,CUST1718,2025-07-31,Network Outage,Resolved,52.0
+CMP1732,CUST1508,2026-03-10,Dropped Calls,Open,
+CMP1733,CUST636,2026-12-05,Slow Internet Speed,Resolved,43.8
+CMP1734,CUST309,2026-07-05,Dropped Calls,Open,
+CMP1735,CUST435,2026-11-29,Billing/Overcharge,Resolved,60.7
+CMP1736,CUST1565,2026-08-11,Billing/Overcharge,Resolved,40.8
+CMP1737,CUST1366,2026-03-12,Slow Internet Speed,Resolved,59.5
+CMP1738,CUST1351,2025-07-27,Slow Internet Speed,Resolved,2.5
+CMP1739,CUST1086,2026-01-20,Billing/Overcharge,Resolved,3.8
+CMP1740,CUST645,2025-07-16,Billing/Overcharge,Resolved,46.4
+CMP1741,CUST1331,2025-06-11,Dropped Calls,Resolved,41.7
+CMP1742,CUST317,2026-01-20,Billing/Overcharge,Resolved,47.1
+CMP1743,CUST491,2025-02-10,Dropped Calls,Open,
+CMP1744,CUST038,2026-01-29,Slow Internet Speed,Resolved,55.3
+CMP1745,CUST650,2026-11-16,Slow Internet Speed,Resolved,30.3
+CMP1746,CUST1535,2026-10-05,Slow Internet Speed,Resolved,46.2
+CMP1747,CUST449,2025-01-15,Slow Internet Speed,Resolved,36.1
+CMP1748,CUST264,2026-01-15,Billing/Overcharge,Resolved,45.3
+CMP1749,CUST854,2026-03-28,Billing/Overcharge,Resolved,21.2
+CMP1750,CUST371,2025-01-03,Billing/Overcharge,Escalated,
+CMP1751,CUST1146,2025-04-18,Slow Internet Speed,Resolved,68.9
+CMP1752,CUST1664,2026-10-31,Slow Internet Speed,Resolved,35.0
+CMP1753,CUST1366,2026-01-13,Slow Internet Speed,Resolved,58.0
+CMP1754,CUST186,2025-12-07,Dropped Calls,Resolved,49.5
+CMP1755,CUST847,2025-09-07,Dropped Calls,Escalated,
+CMP1756,CUST1511,2025-10-14,Slow Internet Speed,Resolved,21.8
+CMP1757,CUST286,2025-10-14,Slow Internet Speed,Resolved,5.7
+CMP1758,CUST1042,2025-06-23,Billing/Overcharge,Escalated,
+CMP1759,CUST070,2026-04-30,Dropped Calls,Resolved,4.8
+CMP1760,CUST886,2025-05-11,Billing/Overcharge,Open,
+CMP1761,CUST140,2026-05-05,Billing/Overcharge,Resolved,31.9
+CMP1762,CUST117,2026-09-20,SIM/Mpesa Issue,Resolved,35.1
+CMP1763,CUST359,2026-03-23,Billing/Overcharge,Resolved,15.1
+CMP1764,CUST878,2025-02-21,Slow Internet Speed,Escalated,
+CMP1765,CUST578,2025-10-30,Dropped Calls,Resolved,43.9
+CMP1766,CUST326,2026-11-10,Billing/Overcharge,Resolved,22.8
+CMP1767,CUST1976,2026-05-14,Billing/Overcharge,Escalated,
+CMP1768,CUST1238,2026-04-11,Network Outage,Resolved,51.9
+CMP1769,CUST1708,2025-05-20,Dropped Calls,Resolved,53.0
+CMP1770,CUST900,2026-03-01,Billing/Overcharge,Escalated,
+CMP1771,CUST182,2025-11-30,Billing/Overcharge,Resolved,62.0
+CMP1772,CUST1167,2025-08-07,Billing/Overcharge,Resolved,70.2
+CMP1773,CUST1061,2026-11-15,SIM/Mpesa Issue,Open,
+CMP1774,CUST1394,2026-04-26,Billing/Overcharge,Escalated,
+CMP1775,CUST1697,2025-01-18,Network Outage,Escalated,
+CMP1776,CUST286,2025-03-06,Slow Internet Speed,Escalated,
+CMP1777,CUST1211,2025-08-12,Dropped Calls,Resolved,9.8
+CMP1778,CUST233,2025-07-31,Dropped Calls,Resolved,27.0
+CMP1779,CUST530,2025-03-03,SIM/Mpesa Issue,Resolved,40.7
+CMP1780,CUST808,2025-02-05,Slow Internet Speed,Resolved,23.3
+CMP1781,CUST1422,2025-06-06,Billing/Overcharge,Resolved,33.9
+CMP1782,CUST875,2025-03-30,Billing/Overcharge,Resolved,19.6
+CMP1783,CUST1523,2026-08-19,Network Outage,Resolved,18.2
+CMP1784,CUST1534,2026-11-23,Slow Internet Speed,Escalated,
+CMP1785,CUST427,2025-11-11,Billing/Overcharge,Resolved,7.4
+CMP1786,CUST212,2026-02-12,SIM/Mpesa Issue,Resolved,21.3
+CMP1787,CUST740,2025-08-04,Slow Internet Speed,Resolved,28.0
+CMP1788,CUST246,2025-10-06,Slow Internet Speed,Escalated,
+CMP1789,CUST240,2025-09-14,Billing/Overcharge,Resolved,44.5
+CMP1790,CUST1137,2026-07-15,Billing/Overcharge,Resolved,18.3
+CMP1791,CUST1493,2025-06-09,Billing/Overcharge,Resolved,62.4
+CMP1792,CUST1701,2026-08-04,Billing/Overcharge,Open,
+CMP1793,CUST028,2025-01-15,Billing/Overcharge,Open,
+CMP1794,CUST1553,2026-06-06,Network Outage,Resolved,11.9
+CMP1795,CUST1763,2025-02-02,Billing/Overcharge,Resolved,23.9
+CMP1796,CUST274,2025-06-17,Slow Internet Speed,Escalated,
+CMP1797,CUST922,2026-06-19,SIM/Mpesa Issue,Resolved,41.8
+CMP1798,CUST1917,2025-07-09,SIM/Mpesa Issue,Resolved,22.9
+CMP1799,CUST296,2025-08-18,Slow Internet Speed,Resolved,55.1
+CMP1800,CUST1886,2025-01-30,Slow Internet Speed,Open,
+CMP1801,CUST1662,2026-06-07,Slow Internet Speed,Resolved,36.1
+CMP1802,CUST067,2025-11-01,Dropped Calls,Resolved,37.3
+CMP1803,CUST1470,2025-01-20,SIM/Mpesa Issue,Open,
+CMP1804,CUST1888,2025-08-22,Slow Internet Speed,Resolved,36.2
+CMP1805,CUST1453,2025-11-15,SIM/Mpesa Issue,Escalated,
+CMP1806,CUST1535,2025-05-23,Slow Internet Speed,Escalated,
+CMP1807,CUST1295,2026-10-19,SIM/Mpesa Issue,Resolved,22.6
+CMP1808,CUST633,2026-05-01,Billing/Overcharge,Resolved,2.2
+CMP1809,CUST325,2025-01-07,Slow Internet Speed,Resolved,68.1
+CMP1810,CUST1498,2026-07-05,Network Outage,Resolved,36.6
+CMP1811,CUST480,2026-12-08,Dropped Calls,Resolved,69.6
+CMP1812,CUST305,2026-09-22,SIM/Mpesa Issue,Resolved,15.9
+CMP1813,CUST552,2026-11-18,Slow Internet Speed,Resolved,25.7
+CMP1814,CUST1594,2026-04-22,Slow Internet Speed,Open,
+CMP1815,CUST174,2026-09-06,SIM/Mpesa Issue,Resolved,4.1
+CMP1816,CUST216,2026-04-17,Network Outage,Resolved,35.9
+CMP1817,CUST301,2026-08-16,Dropped Calls,Open,
+CMP1818,CUST1785,2025-05-11,Billing/Overcharge,Open,
+CMP1819,CUST1534,2025-09-22,Dropped Calls,Resolved,63.6
+CMP1820,CUST1493,2025-06-03,Slow Internet Speed,Resolved,47.3
+CMP1821,CUST1195,2025-02-19,Slow Internet Speed,Resolved,34.1
+CMP1822,CUST073,2025-11-29,Billing/Overcharge,Open,
+CMP1823,CUST538,2026-04-16,Network Outage,Resolved,38.9
+CMP1824,CUST855,2025-02-06,Billing/Overcharge,Open,
+CMP1825,CUST1434,2025-10-12,Slow Internet Speed,Resolved,61.1
+CMP1826,CUST093,2025-06-10,Slow Internet Speed,Resolved,31.3
+CMP1827,CUST812,2025-04-22,Dropped Calls,Resolved,63.6
+CMP1828,CUST635,2025-11-02,Dropped Calls,Resolved,52.5
+CMP1829,CUST460,2026-04-12,Billing/Overcharge,Open,
+CMP1830,CUST853,2025-06-23,SIM/Mpesa Issue,Resolved,55.1
+CMP1831,CUST1215,2025-06-17,Dropped Calls,Open,
+CMP1832,CUST772,2026-11-10,Billing/Overcharge,Resolved,26.7
+CMP1833,CUST1381,2026-05-05,SIM/Mpesa Issue,Resolved,29.1
+CMP1834,CUST134,2025-06-01,Slow Internet Speed,Open,
+CMP1835,CUST019,2025-02-19,Billing/Overcharge,Resolved,41.3
+CMP1836,CUST1200,2025-05-04,Network Outage,Resolved,14.4
+CMP1837,CUST1765,2025-04-23,Network Outage,Resolved,40.1
+CMP1838,CUST517,2025-09-04,Slow Internet Speed,Resolved,5.8
+CMP1839,CUST1335,2026-07-13,Network Outage,Resolved,36.6
+CMP1840,CUST541,2026-09-08,Slow Internet Speed,Resolved,55.2
+CMP1841,CUST1171,2025-06-24,Dropped Calls,Resolved,20.5
+CMP1842,CUST1652,2026-02-08,Billing/Overcharge,Resolved,71.2
+CMP1843,CUST456,2026-03-10,Dropped Calls,Escalated,
+CMP1844,CUST1671,2026-05-21,Billing/Overcharge,Resolved,49.1
+CMP1845,CUST1549,2025-05-25,Billing/Overcharge,Resolved,9.0
+CMP1846,CUST1884,2025-09-26,Billing/Overcharge,Resolved,70.2
+CMP1847,CUST1466,2026-08-29,Dropped Calls,Resolved,28.7
+CMP1848,CUST990,2025-09-14,Network Outage,Resolved,57.3
+CMP1849,CUST1280,2026-06-04,SIM/Mpesa Issue,Resolved,24.7
+CMP1850,CUST1322,2025-05-26,Billing/Overcharge,Resolved,67.6
+CMP1851,CUST1890,2026-01-20,Slow Internet Speed,Resolved,54.5
+CMP1852,CUST1427,2026-02-08,Billing/Overcharge,Resolved,14.7
+CMP1853,CUST1910,2025-12-23,Slow Internet Speed,Escalated,
+CMP1854,CUST1871,2026-04-30,Network Outage,Resolved,36.9
+CMP1855,CUST773,2026-06-22,Network Outage,Resolved,36.3
+CMP1856,CUST1029,2025-08-22,Slow Internet Speed,Open,
+CMP1857,CUST525,2025-03-02,Slow Internet Speed,Escalated,
+CMP1858,CUST505,2025-12-08,Billing/Overcharge,Resolved,3.7
+CMP1859,CUST1448,2025-09-06,SIM/Mpesa Issue,Resolved,10.3
+CMP1860,CUST698,2026-12-02,Slow Internet Speed,Resolved,24.3
+CMP1861,CUST1915,2025-05-14,Dropped Calls,Resolved,34.4
+CMP1862,CUST1076,2025-03-13,SIM/Mpesa Issue,Resolved,33.2
+CMP1863,CUST1958,2026-11-19,Dropped Calls,Resolved,43.8
+CMP1864,CUST191,2026-05-02,Dropped Calls,Resolved,37.4
+CMP1865,CUST422,2025-09-13,Network Outage,Resolved,23.9
+CMP1866,CUST1469,2025-04-25,Slow Internet Speed,Resolved,44.3
+CMP1867,CUST1548,2025-09-20,Network Outage,Escalated,
+CMP1868,CUST381,2025-01-26,SIM/Mpesa Issue,Resolved,12.1
+CMP1869,CUST1834,2025-01-18,Network Outage,Resolved,71.3
+CMP1870,CUST306,2026-09-29,Slow Internet Speed,Resolved,53.4
+CMP1871,CUST001,2025-04-08,Slow Internet Speed,Resolved,21.9
+CMP1872,CUST225,2025-01-24,SIM/Mpesa Issue,Resolved,24.6
+CMP1873,CUST1344,2026-05-06,Billing/Overcharge,Open,
+CMP1874,CUST1493,2026-06-01,Slow Internet Speed,Escalated,
+CMP1875,CUST004,2026-06-29,Network Outage,Resolved,59.7
+CMP1876,CUST129,2026-11-27,Slow Internet Speed,Resolved,38.6
+CMP1877,CUST1251,2025-09-03,Slow Internet Speed,Open,
+CMP1878,CUST1578,2026-01-11,Dropped Calls,Resolved,51.2
+CMP1879,CUST1024,2026-03-09,Slow Internet Speed,Resolved,21.9
+CMP1880,CUST536,2025-02-02,Slow Internet Speed,Resolved,58.8
+CMP1881,CUST500,2026-10-01,Slow Internet Speed,Resolved,26.8
+CMP1882,CUST277,2025-08-05,Slow Internet Speed,Open,
+CMP1883,CUST1701,2025-05-31,Network Outage,Resolved,48.7
+CMP1884,CUST018,2026-08-02,Billing/Overcharge,Resolved,70.6
+CMP1885,CUST1708,2026-03-18,Slow Internet Speed,Resolved,42.2
+CMP1886,CUST003,2025-01-19,Slow Internet Speed,Resolved,57.5
+CMP1887,CUST157,2026-06-26,Dropped Calls,Resolved,52.4
+CMP1888,CUST386,2026-11-11,Slow Internet Speed,Escalated,
+CMP1889,CUST433,2025-08-04,Billing/Overcharge,Resolved,49.7
+CMP1890,CUST856,2025-10-25,Billing/Overcharge,Resolved,2.4
+CMP1891,CUST454,2025-09-30,Slow Internet Speed,Resolved,34.4
+CMP1892,CUST1626,2026-02-26,SIM/Mpesa Issue,Escalated,
+CMP1893,CUST994,2026-03-06,Slow Internet Speed,Resolved,69.6
+CMP1894,CUST169,2026-03-04,Billing/Overcharge,Resolved,56.5
+CMP1895,CUST568,2026-07-31,Billing/Overcharge,Open,
+CMP1896,CUST430,2026-10-18,Slow Internet Speed,Resolved,56.0
+CMP1897,CUST151,2025-03-17,Network Outage,Resolved,41.8
+CMP1898,CUST1328,2025-11-27,Billing/Overcharge,Resolved,52.1
+CMP1899,CUST295,2025-09-01,Network Outage,Resolved,42.2
+CMP1900,CUST043,2025-04-03,Slow Internet Speed,Open,
+CMP1901,CUST1770,2025-03-09,Billing/Overcharge,Open,
+CMP1902,CUST482,2026-05-26,Dropped Calls,Resolved,12.7
+CMP1903,CUST1126,2026-01-22,Network Outage,Resolved,45.5
+CMP1904,CUST810,2026-03-05,Slow Internet Speed,Resolved,44.8
+CMP1905,CUST1492,2025-06-27,Slow Internet Speed,Resolved,60.6
+CMP1906,CUST1757,2025-10-01,Billing/Overcharge,Escalated,
+CMP1907,CUST672,2026-11-09,Slow Internet Speed,Resolved,11.1
+CMP1908,CUST1172,2026-09-26,SIM/Mpesa Issue,Resolved,49.2
+CMP1909,CUST958,2025-03-27,Slow Internet Speed,Open,
+CMP1910,CUST1672,2026-01-03,Dropped Calls,Resolved,2.8
+CMP1911,CUST600,2026-09-14,Billing/Overcharge,Resolved,68.3
+CMP1912,CUST647,2026-07-29,Billing/Overcharge,Resolved,8.4
+CMP1913,CUST1086,2026-03-29,SIM/Mpesa Issue,Resolved,1.9
+CMP1914,CUST959,2026-05-07,Network Outage,Resolved,22.9
+CMP1915,CUST410,2026-08-20,Dropped Calls,Resolved,11.3
+CMP1916,CUST1554,2026-03-29,Dropped Calls,Resolved,49.9
+CMP1917,CUST230,2026-04-19,Slow Internet Speed,Resolved,29.8
+CMP1918,CUST495,2025-08-02,Slow Internet Speed,Resolved,55.9
+CMP1919,CUST697,2026-10-11,Slow Internet Speed,Resolved,66.3
+CMP1920,CUST169,2025-10-05,Slow Internet Speed,Resolved,62.9
+CMP1921,CUST1207,2025-09-06,Slow Internet Speed,Resolved,53.1
+CMP1922,CUST1484,2025-08-25,Billing/Overcharge,Resolved,5.0
+CMP1923,CUST1074,2026-04-05,Slow Internet Speed,Resolved,10.4
+CMP1924,CUST536,2025-04-16,Dropped Calls,Open,
+CMP1925,CUST008,2025-11-14,Slow Internet Speed,Resolved,15.3
+CMP1926,CUST905,2026-08-12,Network Outage,Resolved,23.7
+CMP1927,CUST009,2026-01-24,Billing/Overcharge,Resolved,47.8
+CMP1928,CUST275,2026-10-05,Billing/Overcharge,Resolved,38.1
+CMP1929,CUST1078,2026-09-21,Slow Internet Speed,Resolved,22.9
+CMP1930,CUST115,2025-05-28,Slow Internet Speed,Resolved,12.9
+CMP1931,CUST1598,2025-03-20,Network Outage,Resolved,65.7
+CMP1932,CUST1664,2025-08-08,Billing/Overcharge,Open,
+CMP1933,CUST1168,2025-01-05,Slow Internet Speed,Resolved,25.0
+CMP1934,CUST1122,2025-04-30,SIM/Mpesa Issue,Resolved,25.8
+CMP1935,CUST193,2026-07-17,Slow Internet Speed,Resolved,55.7
+CMP1936,CUST1839,2026-04-07,Billing/Overcharge,Resolved,52.0
+CMP1937,CUST1404,2026-12-06,Slow Internet Speed,Resolved,46.5
+CMP1938,CUST1149,2026-03-19,Slow Internet Speed,Resolved,50.1
+CMP1939,CUST1519,2025-10-26,Billing/Overcharge,Resolved,44.1
+CMP1940,CUST340,2025-08-09,Slow Internet Speed,Escalated,
+CMP1941,CUST690,2025-03-13,Network Outage,Resolved,14.2
+CMP1942,CUST381,2025-01-21,Dropped Calls,Resolved,18.1
+CMP1943,CUST1180,2026-07-01,Slow Internet Speed,Open,
+CMP1944,CUST540,2025-06-19,Network Outage,Escalated,
+CMP1945,CUST213,2025-09-01,Network Outage,Resolved,40.4
+CMP1946,CUST230,2025-12-13,Dropped Calls,Escalated,
+CMP1947,CUST1227,2025-05-28,Slow Internet Speed,Open,
+CMP1948,CUST1880,2025-10-22,Billing/Overcharge,Open,
+CMP1949,CUST268,2025-08-01,Slow Internet Speed,Open,
+CMP1950,CUST1818,2025-06-23,Slow Internet Speed,Resolved,16.6
+CMP1951,CUST742,2025-07-24,Slow Internet Speed,Resolved,70.1
+CMP1952,CUST1724,2025-10-31,SIM/Mpesa Issue,Resolved,21.8
+CMP1953,CUST1161,2025-08-14,Billing/Overcharge,Resolved,21.2
+CMP1954,CUST1646,2025-08-07,Network Outage,Escalated,
+CMP1955,CUST836,2026-11-27,Network Outage,Resolved,15.3
+CMP1956,CUST1156,2025-01-03,Slow Internet Speed,Resolved,50.9
+CMP1957,CUST944,2026-03-27,Network Outage,Resolved,23.2
+CMP1958,CUST1231,2026-03-13,Dropped Calls,Resolved,25.4
+CMP1959,CUST942,2026-09-04,Slow Internet Speed,Resolved,67.3
+CMP1960,CUST676,2025-01-17,Dropped Calls,Open,
+CMP1961,CUST1226,2025-08-23,Billing/Overcharge,Escalated,
+CMP1962,CUST1884,2026-04-19,Dropped Calls,Resolved,57.4
+CMP1963,CUST1767,2026-01-02,Billing/Overcharge,Resolved,20.1
+CMP1964,CUST842,2026-12-02,SIM/Mpesa Issue,Resolved,9.2
+CMP1965,CUST1066,2025-01-18,Dropped Calls,Open,
+CMP1966,CUST1808,2026-01-01,Slow Internet Speed,Resolved,48.9
+CMP1967,CUST526,2026-06-29,Network Outage,Open,
+CMP1968,CUST884,2025-06-08,Dropped Calls,Resolved,27.6
+CMP1969,CUST1199,2026-05-03,Billing/Overcharge,Resolved,70.6
+CMP1970,CUST1412,2026-03-14,SIM/Mpesa Issue,Resolved,59.0
+CMP1971,CUST164,2026-05-25,Billing/Overcharge,Resolved,68.8
+CMP1972,CUST1447,2026-03-04,Billing/Overcharge,Escalated,
+CMP1973,CUST1728,2026-03-03,Dropped Calls,Resolved,58.0
+CMP1974,CUST828,2026-07-25,Network Outage,Resolved,21.3
+CMP1975,CUST170,2026-06-22,Dropped Calls,Resolved,21.1
+CMP1976,CUST554,2026-09-16,Dropped Calls,Resolved,51.6
+CMP1977,CUST1015,2025-12-11,Network Outage,Resolved,25.3
+CMP1978,CUST264,2025-10-12,Network Outage,Escalated,
+CMP1979,CUST1751,2026-12-01,Dropped Calls,Open,
+CMP1980,CUST1254,2026-10-13,Billing/Overcharge,Resolved,32.1
+CMP1981,CUST1148,2026-06-02,Slow Internet Speed,Resolved,18.8
+CMP1982,CUST1535,2026-11-20,Slow Internet Speed,Resolved,34.8
+CMP1983,CUST626,2025-01-24,Slow Internet Speed,Open,
+CMP1984,CUST425,2026-09-18,Slow Internet Speed,Resolved,14.9
+CMP1985,CUST1488,2025-07-02,Network Outage,Resolved,39.0
+CMP1986,CUST1563,2025-04-13,Dropped Calls,Resolved,67.2
+CMP1987,CUST557,2026-10-12,Slow Internet Speed,Resolved,50.3
+CMP1988,CUST1944,2026-01-01,Slow Internet Speed,Resolved,10.3
+CMP1989,CUST1814,2025-01-29,SIM/Mpesa Issue,Resolved,44.5
+CMP1990,CUST1243,2025-09-12,Slow Internet Speed,Resolved,42.5
+CMP1991,CUST920,2026-03-29,Slow Internet Speed,Resolved,17.8
+CMP1992,CUST1163,2026-11-22,Billing/Overcharge,Resolved,48.4
+CMP1993,CUST848,2025-04-20,Dropped Calls,Resolved,38.5
+CMP1994,CUST240,2025-04-10,Billing/Overcharge,Resolved,46.1
+CMP1995,CUST437,2025-11-29,Network Outage,Resolved,4.3
+CMP1996,CUST1052,2026-10-13,Billing/Overcharge,Resolved,30.1
+CMP1997,CUST523,2026-10-18,SIM/Mpesa Issue,Resolved,51.8
+CMP1998,CUST1204,2026-07-05,Slow Internet Speed,Resolved,7.7
+CMP1999,CUST340,2025-04-15,Slow Internet Speed,Resolved,55.6
+CMP2000,CUST545,2025-08-27,Billing/Overcharge,Resolved,0.9
